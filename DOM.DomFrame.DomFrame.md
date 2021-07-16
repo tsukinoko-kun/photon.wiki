@@ -1,5 +1,3 @@
-[@frank-mayer/photon](../wiki/Home) / [Exports](../wiki/modules) / [DOM/DomFrame](../wiki/DOM.DomFrame) / DomFrame
-
 # Class: DomFrame
 
 [DOM/DomFrame](../wiki/DOM.DomFrame).DomFrame

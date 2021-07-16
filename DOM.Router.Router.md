@@ -1,5 +1,3 @@
-[@frank-mayer/photon](../wiki/Home) / [Exports](../wiki/modules) / [DOM/Router](../wiki/DOM.Router) / Router
-
 # Class: Router
 
 [DOM/Router](../wiki/DOM.Router).Router

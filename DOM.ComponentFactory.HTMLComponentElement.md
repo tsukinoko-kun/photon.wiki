@@ -1,5 +1,3 @@
-[@frank-mayer/photon](../wiki/Home) / [Exports](../wiki/modules) / [DOM/ComponentFactory](../wiki/DOM.ComponentFactory) / HTMLComponentElement
-
 # Class: HTMLComponentElement
 
 [DOM/ComponentFactory](../wiki/DOM.ComponentFactory).HTMLComponentElement

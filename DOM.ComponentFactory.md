@@ -1,5 +1,3 @@
-[@frank-mayer/photon](../wiki/Home) / [Exports](../wiki/modules) / DOM/ComponentFactory
-
 # Module: DOM/ComponentFactory
 
 ## Table of contents

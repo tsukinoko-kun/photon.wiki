@@ -1,5 +1,3 @@
-[@frank-mayer/photon](../wiki/Home) / [Exports](../wiki/modules) / index
-
 # Module: index
 
 ## Table of contents

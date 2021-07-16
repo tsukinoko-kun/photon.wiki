@@ -1,5 +1,3 @@
-[@frank-mayer/photon](../wiki/Home) / [Exports](../wiki/modules) / Math/hash
-
 # Module: Math/hash
 
 ## Table of contents

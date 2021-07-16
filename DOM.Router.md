@@ -1,5 +1,3 @@
-[@frank-mayer/photon](../wiki/Home) / [Exports](../wiki/modules) / DOM/Router
-
 # Module: DOM/Router
 
 ## Table of contents

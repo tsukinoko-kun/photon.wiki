@@ -1,5 +1,3 @@
-[@frank-mayer/photon](../wiki/Home) / [Exports](../wiki/modules) / [DOM/Components](../wiki/DOM.Components) / Components
-
 # Class: Components
 
 [DOM/Components](../wiki/DOM.Components).Components

@@ -1,5 +1,3 @@
-@frank-mayer/photon / [Exports](../wiki/modules)
-
 # Photon <img src="https://raw.githubusercontent.com/Frank-Mayer/photon/main/icon.svg" height="42" />
 
 Use retro tech at the speed of light towards the future.

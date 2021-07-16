@@ -1,5 +1,3 @@
-[@frank-mayer/photon](../wiki/Home) / Exports
-
 # @frank-mayer/photon
 
 ## Table of contents
