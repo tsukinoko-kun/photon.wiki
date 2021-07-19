@@ -26,7 +26,7 @@
 
 #### Defined in
 
-[src/Math/hash.ts:1](https://github.com/Frank-Mayer/photon/blob/242ef4e/src/Math/hash.ts#L1)
+[src/Math/hash.ts:1](https://github.com/Frank-Mayer/photon/blob/f8677f4/src/Math/hash.ts#L1)
 
 ___
 
@@ -46,4 +46,4 @@ ___
 
 #### Defined in
 
-[src/Math/hash.ts:24](https://github.com/Frank-Mayer/photon/blob/242ef4e/src/Math/hash.ts#L24)
+[src/Math/hash.ts:24](https://github.com/Frank-Mayer/photon/blob/f8677f4/src/Math/hash.ts#L24)
