@@ -58,7 +58,7 @@ Recursive components are possible.
 
 #### Defined in
 
-[src/DOM/Components.ts:38](https://github.com/Frank-Mayer/photon/blob/8269133/src/DOM/Components.ts#L38)
+[src/DOM/Components.ts:38](https://github.com/Frank-Mayer/photon/blob/242ef4e/src/DOM/Components.ts#L38)
 
 ## Properties
 
@@ -68,7 +68,7 @@ Recursive components are possible.
 
 #### Defined in
 
-[src/DOM/Components.ts:47](https://github.com/Frank-Mayer/photon/blob/8269133/src/DOM/Components.ts#L47)
+[src/DOM/Components.ts:47](https://github.com/Frank-Mayer/photon/blob/242ef4e/src/DOM/Components.ts#L47)
 
 ## Methods
 
@@ -90,7 +90,7 @@ Function to resolve a components location.
 
 #### Defined in
 
-[src/DOM/Components.ts:43](https://github.com/Frank-Mayer/photon/blob/8269133/src/DOM/Components.ts#L43)
+[src/DOM/Components.ts:43](https://github.com/Frank-Mayer/photon/blob/242ef4e/src/DOM/Components.ts#L43)
 
 ___
 
@@ -112,4 +112,4 @@ Resolves the components asynchronously and recursively.
 
 #### Defined in
 
-[src/DOM/Components.ts:56](https://github.com/Frank-Mayer/photon/blob/8269133/src/DOM/Components.ts#L56)
+[src/DOM/Components.ts:56](https://github.com/Frank-Mayer/photon/blob/242ef4e/src/DOM/Components.ts#L56)

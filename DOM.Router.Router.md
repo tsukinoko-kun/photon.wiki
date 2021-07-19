@@ -42,6 +42,7 @@ If no href attribute is given, it will be added automatically.
 - [onPopState](../wiki/DOM.Router.Router#onpopstate)
 - [pageTitleToHref](../wiki/DOM.Router.Router#pagetitletohref)
 - [pageTitleToStoreLocation](../wiki/DOM.Router.Router#pagetitletostorelocation)
+- [preloadSubpages](../wiki/DOM.Router.Router#preloadsubpages)
 - [pushState](../wiki/DOM.Router.Router#pushstate)
 - [setPage](../wiki/DOM.Router.Router#setpage)
 
@@ -66,7 +67,7 @@ If no href attribute is given, it will be added automatically.
 
 #### Defined in
 
-[src/DOM/Router.ts:48](https://github.com/Frank-Mayer/photon/blob/8269133/src/DOM/Router.ts#L48)
+[src/DOM/Router.ts:48](https://github.com/Frank-Mayer/photon/blob/242ef4e/src/DOM/Router.ts#L48)
 
 ## Properties
 
@@ -76,7 +77,7 @@ If no href attribute is given, it will be added automatically.
 
 #### Defined in
 
-[src/DOM/Router.ts:34](https://github.com/Frank-Mayer/photon/blob/8269133/src/DOM/Router.ts#L34)
+[src/DOM/Router.ts:34](https://github.com/Frank-Mayer/photon/blob/242ef4e/src/DOM/Router.ts#L34)
 
 ___
 
@@ -88,7 +89,7 @@ The sub-page Frame.
 
 #### Defined in
 
-[src/DOM/Router.ts:22](https://github.com/Frank-Mayer/photon/blob/8269133/src/DOM/Router.ts#L22)
+[src/DOM/Router.ts:22](https://github.com/Frank-Mayer/photon/blob/242ef4e/src/DOM/Router.ts#L22)
 
 ___
 
@@ -98,7 +99,7 @@ ___
 
 #### Defined in
 
-[src/DOM/Router.ts:31](https://github.com/Frank-Mayer/photon/blob/8269133/src/DOM/Router.ts#L31)
+[src/DOM/Router.ts:31](https://github.com/Frank-Mayer/photon/blob/242ef4e/src/DOM/Router.ts#L31)
 
 ___
 
@@ -108,7 +109,7 @@ ___
 
 #### Defined in
 
-[src/DOM/Router.ts:33](https://github.com/Frank-Mayer/photon/blob/8269133/src/DOM/Router.ts#L33)
+[src/DOM/Router.ts:33](https://github.com/Frank-Mayer/photon/blob/242ef4e/src/DOM/Router.ts#L33)
 
 ___
 
@@ -120,7 +121,7 @@ Currently loaded path on the Frame.
 
 #### Defined in
 
-[src/DOM/Router.ts:27](https://github.com/Frank-Mayer/photon/blob/8269133/src/DOM/Router.ts#L27)
+[src/DOM/Router.ts:27](https://github.com/Frank-Mayer/photon/blob/242ef4e/src/DOM/Router.ts#L27)
 
 ___
 
@@ -144,7 +145,7 @@ ___
 
 #### Defined in
 
-[src/DOM/Router.ts:35](https://github.com/Frank-Mayer/photon/blob/8269133/src/DOM/Router.ts#L35)
+[src/DOM/Router.ts:35](https://github.com/Frank-Mayer/photon/blob/242ef4e/src/DOM/Router.ts#L35)
 
 ___
 
@@ -154,7 +155,7 @@ ___
 
 #### Defined in
 
-[src/DOM/Router.ts:37](https://github.com/Frank-Mayer/photon/blob/8269133/src/DOM/Router.ts#L37)
+[src/DOM/Router.ts:37](https://github.com/Frank-Mayer/photon/blob/242ef4e/src/DOM/Router.ts#L37)
 
 ___
 
@@ -164,7 +165,7 @@ ___
 
 #### Defined in
 
-[src/DOM/Router.ts:29](https://github.com/Frank-Mayer/photon/blob/8269133/src/DOM/Router.ts#L29)
+[src/DOM/Router.ts:29](https://github.com/Frank-Mayer/photon/blob/242ef4e/src/DOM/Router.ts#L29)
 
 ## Methods
 
@@ -180,7 +181,7 @@ Gets the name of the page that should be displayed now
 
 #### Defined in
 
-[src/DOM/Router.ts:118](https://github.com/Frank-Mayer/photon/blob/8269133/src/DOM/Router.ts#L118)
+[src/DOM/Router.ts:136](https://github.com/Frank-Mayer/photon/blob/242ef4e/src/DOM/Router.ts#L136)
 
 ___
 
@@ -196,7 +197,7 @@ the current subPage name
 
 #### Defined in
 
-[src/DOM/Router.ts:148](https://github.com/Frank-Mayer/photon/blob/8269133/src/DOM/Router.ts#L148)
+[src/DOM/Router.ts:166](https://github.com/Frank-Mayer/photon/blob/242ef4e/src/DOM/Router.ts#L166)
 
 ___
 
@@ -218,7 +219,7 @@ Links every anchor tags to the router
 
 #### Defined in
 
-[src/DOM/Router.ts:80](https://github.com/Frank-Mayer/photon/blob/8269133/src/DOM/Router.ts#L80)
+[src/DOM/Router.ts:98](https://github.com/Frank-Mayer/photon/blob/242ef4e/src/DOM/Router.ts#L98)
 
 ___
 
@@ -240,7 +241,7 @@ Load special sub-page content if needed.
 
 #### Defined in
 
-[src/DOM/Router.ts:141](https://github.com/Frank-Mayer/photon/blob/8269133/src/DOM/Router.ts#L141)
+[src/DOM/Router.ts:159](https://github.com/Frank-Mayer/photon/blob/242ef4e/src/DOM/Router.ts#L159)
 
 ___
 
@@ -260,7 +261,7 @@ ___
 
 #### Defined in
 
-[src/DOM/Router.ts:210](https://github.com/Frank-Mayer/photon/blob/8269133/src/DOM/Router.ts#L210)
+[src/DOM/Router.ts:230](https://github.com/Frank-Mayer/photon/blob/242ef4e/src/DOM/Router.ts#L230)
 
 ___
 
@@ -282,7 +283,7 @@ ___
 
 #### Defined in
 
-[src/DOM/Router.ts:134](https://github.com/Frank-Mayer/photon/blob/8269133/src/DOM/Router.ts#L134)
+[src/DOM/Router.ts:152](https://github.com/Frank-Mayer/photon/blob/242ef4e/src/DOM/Router.ts#L152)
 
 ___
 
@@ -305,7 +306,23 @@ Default subpage location: /content/*.html
 
 #### Defined in
 
-[src/DOM/Router.ts:127](https://github.com/Frank-Mayer/photon/blob/8269133/src/DOM/Router.ts#L127)
+[src/DOM/Router.ts:145](https://github.com/Frank-Mayer/photon/blob/242ef4e/src/DOM/Router.ts#L145)
+
+___
+
+### preloadSubpages
+
+▸ `Protected` **preloadSubpages**(): `Promise`<`void`\>
+
+Preload all subpages in cache
+
+#### Returns
+
+`Promise`<`void`\>
+
+#### Defined in
+
+[src/DOM/Router.ts:82](https://github.com/Frank-Mayer/photon/blob/242ef4e/src/DOM/Router.ts#L82)
 
 ___
 
@@ -327,7 +344,7 @@ Push a new location to the url without reloading the page.
 
 #### Defined in
 
-[src/DOM/Router.ts:219](https://github.com/Frank-Mayer/photon/blob/8269133/src/DOM/Router.ts#L219)
+[src/DOM/Router.ts:239](https://github.com/Frank-Mayer/photon/blob/242ef4e/src/DOM/Router.ts#L239)
 
 ___
 
@@ -350,4 +367,4 @@ Injects the content of a given sub-page into the sub-page Frame.
 
 #### Defined in
 
-[src/DOM/Router.ts:156](https://github.com/Frank-Mayer/photon/blob/8269133/src/DOM/Router.ts#L156)
+[src/DOM/Router.ts:174](https://github.com/Frank-Mayer/photon/blob/242ef4e/src/DOM/Router.ts#L174)

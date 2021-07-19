@@ -9,4 +9,5 @@
 - [DOM/DomFrame](../wiki/DOM.DomFrame)
 - [DOM/Router](../wiki/DOM.Router)
 - [Math/hash](../wiki/Math.hash)
+- [Timing/Timing](../wiki/Timing.Timing)
 - [index](../wiki/index)
