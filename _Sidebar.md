@@ -12,3 +12,4 @@
 - [Math/hash](../wiki/Math.hash)
 - [Timing/Timing](../wiki/Timing.Timing)
 - [index](../wiki/index)
+- [lib/Navigator](../wiki/lib.Navigator)

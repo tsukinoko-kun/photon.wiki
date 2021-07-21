@@ -28,7 +28,7 @@
 
 #### Defined in
 
-[src/Timing/Timing.ts:6](https://github.com/Frank-Mayer/photon/blob/f8677f4/src/Timing/Timing.ts#L6)
+[src/Timing/Timing.ts:6](https://github.com/Frank-Mayer/photon/blob/278cfd6/src/Timing/Timing.ts#L6)
 
 ___
 
@@ -59,7 +59,7 @@ The doOnce function executes a callback only one time
 
 #### Defined in
 
-[src/Timing/Timing.ts:31](https://github.com/Frank-Mayer/photon/blob/f8677f4/src/Timing/Timing.ts#L31)
+[src/Timing/Timing.ts:31](https://github.com/Frank-Mayer/photon/blob/278cfd6/src/Timing/Timing.ts#L31)
 
 ___
 
@@ -67,7 +67,7 @@ ___
 
 ▸ **retriggerableDelay**(`callback`, `ms`): `void`
 
-Sets a timer that will get reseton
+Sets a timer that will get reset on the next call
 
 **`async`**
 
@@ -84,4 +84,4 @@ Sets a timer that will get reseton
 
 #### Defined in
 
-[src/Timing/Timing.ts:16](https://github.com/Frank-Mayer/photon/blob/f8677f4/src/Timing/Timing.ts#L16)
+[src/Timing/Timing.ts:16](https://github.com/Frank-Mayer/photon/blob/278cfd6/src/Timing/Timing.ts#L16)

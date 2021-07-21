@@ -33,7 +33,7 @@ Stores information about components to simplify the resolving.
 
 #### Defined in
 
-[src/DOM/ComponentFactory.ts:51](https://github.com/Frank-Mayer/photon/blob/f8677f4/src/DOM/ComponentFactory.ts#L51)
+[src/DOM/ComponentFactory.ts:51](https://github.com/Frank-Mayer/photon/blob/278cfd6/src/DOM/ComponentFactory.ts#L51)
 
 ## Properties
 
@@ -43,7 +43,7 @@ Stores information about components to simplify the resolving.
 
 #### Defined in
 
-[src/DOM/ComponentFactory.ts:7](https://github.com/Frank-Mayer/photon/blob/f8677f4/src/DOM/ComponentFactory.ts#L7)
+[src/DOM/ComponentFactory.ts:7](https://github.com/Frank-Mayer/photon/blob/278cfd6/src/DOM/ComponentFactory.ts#L7)
 
 ## Methods
 
@@ -63,7 +63,7 @@ Stores information about components to simplify the resolving.
 
 #### Defined in
 
-[src/DOM/ComponentFactory.ts:9](https://github.com/Frank-Mayer/photon/blob/f8677f4/src/DOM/ComponentFactory.ts#L9)
+[src/DOM/ComponentFactory.ts:9](https://github.com/Frank-Mayer/photon/blob/278cfd6/src/DOM/ComponentFactory.ts#L9)
 
 ___
 
@@ -83,4 +83,4 @@ ___
 
 #### Defined in
 
-[src/DOM/ComponentFactory.ts:55](https://github.com/Frank-Mayer/photon/blob/f8677f4/src/DOM/ComponentFactory.ts#L55)
+[src/DOM/ComponentFactory.ts:55](https://github.com/Frank-Mayer/photon/blob/278cfd6/src/DOM/ComponentFactory.ts#L55)

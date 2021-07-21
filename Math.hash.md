@@ -13,12 +13,14 @@
 
 ▸ **hash**(`value`, `allowNegative?`): `number`
 
+Simple 32 bit hash.
+
 #### Parameters
 
-| Name | Type | Default value |
-| :------ | :------ | :------ |
-| `value` | `string` \| { `toString`: () => `string`  } | `undefined` |
-| `allowNegative` | `boolean` | `false` |
+| Name | Type | Default value | Description |
+| :------ | :------ | :------ | :------ |
+| `value` | `string` \| { `toString`: () => `string`  } | `undefined` | - |
+| `allowNegative` | `boolean` | `false` | true to use signed 32 bit integer, false to use unsigned 32 bit integer. |
 
 #### Returns
 
@@ -26,13 +28,15 @@
 
 #### Defined in
 
-[src/Math/hash.ts:1](https://github.com/Frank-Mayer/photon/blob/f8677f4/src/Math/hash.ts#L1)
+[src/Math/hash.ts:5](https://github.com/Frank-Mayer/photon/blob/278cfd6/src/Math/hash.ts#L5)
 
 ___
 
 ### hashAsync
 
 ▸ **hashAsync**(`value`): `Promise`<`number`\>
+
+SHA-1 160 bit hash.
 
 #### Parameters
 
@@ -46,4 +50,4 @@ ___
 
 #### Defined in
 
-[src/Math/hash.ts:24](https://github.com/Frank-Mayer/photon/blob/f8677f4/src/Math/hash.ts#L24)
+[src/Math/hash.ts:31](https://github.com/Frank-Mayer/photon/blob/278cfd6/src/Math/hash.ts#L31)
