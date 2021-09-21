@@ -4,22 +4,36 @@
 
 The router offers high-performance, asynchronous and cached loading of subpages.
 
-Standard settings require that your subpages are stored as HTML files in a "content" folder, which is in the root directory of your web server.
-In addition, only paths of the main domain are routed (this can be overwritten using getCurrentSubPageName and pageTitleToHref).
-
-To do special things after the HTML-injection, you can overwrite onInject (this method is by default empty).
-
-To link an anchor tag to the router, add a "route" attribute with the title of the subpage.
-```html
-<a route="about">About</a>
-<a route="home" href="/">Home</a>
+Standard settings require your subpages to be stored as HTML files in a "content" folder, which is in the root directory of your web server.
 ```
-If no href attribute is given, it will be added automatically.
+📦 root
+┗ 📂 content
+  ┣ 📜 foo.html
+  ┣ 📜 bar.html
+  ┗ 📜 baz.html
+```
 
-You can specify the trigger of a routing anchor tag using the trigger attribute:
+In addition, only paths of the main domain are routed (this can be overwritten using `getCurrentSubPageName` and `pageTitleToHref`).
+
+To do special things after the HTML-injection, you can overwrite `onInject` (this method is empty by default).
+
+To link an anchor tag to the Router, add a `route` attribute with the name of the subpage.
+```html
+<a route="about">Linked to /content/about.html</a>
+<a route="home" href="/">Linked to /content/home.html</a>
+```
+If no `href` attribute is given, it will be added automatically using the `pageTitleToHref` method.
+
+You can specify the trigger of a routing anchor tag using the `trigger` attribute:
 ```html
 <a route="info" trigger="mouseenter">Info</a>
 ```
+
+## Hierarchy
+
+- **`Router`**
+
+  ↳ [`MultiLanguageRouter`](MultiLanguageRouter.md)
 
 ## Table of contents
 
@@ -50,31 +64,25 @@ You can specify the trigger of a routing anchor tag using the trigger attribute:
 - [preloadSubpages](Router.md#preloadsubpages)
 - [pushState](Router.md#pushstate)
 - [replaceState](Router.md#replacestate)
-- [saveData](Router.md#savedata)
 - [setPage](Router.md#setpage)
+- [saveData](Router.md#savedata)
 
 ## Constructors
 
 ### constructor
 
-• **new Router**(`param`)
+• **new Router**(`options`, `additionalOptions?`)
 
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `param` | `Object` |
-| `param.fallbackSite?` | `string` |
-| `param.frame` | [`DomFrame`](DomFrame.md) |
-| `param.homeAsEmpty?` | `boolean` |
-| `param.homeSite?` | `string` |
-| `param.siteNameClassPushElement?` | `HTMLElement` |
-| `param.sitemap` | `Set`<`string`\> |
-| `param.setWindowTitle?` | (`newPage`: `string`) => `string` |
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `options` | [`RouterOptions`](../interfaces/RouterOptions.md) | Router options |
+| `additionalOptions` | [`AdditionalOptions`](../modules.md#additionaloptions) | - |
 
 #### Defined in
 
-[DOM/Router.ts:54](https://github.com/Frank-Mayer/photon/blob/84ef301/src/DOM/Router.ts#L54)
+[DOM/Router.ts:106](https://github.com/Frank-Mayer/photon/blob/fca38cd/src/DOM/Router.ts#L106)
 
 ## Properties
 
@@ -82,9 +90,11 @@ You can specify the trigger of a routing anchor tag using the trigger attribute:
 
 • `Protected` `Readonly` **fallbackSite**: `string`
 
+The `HTMLElement` to push the current page title as class (default is `document.body`).
+
 #### Defined in
 
-[DOM/Router.ts:40](https://github.com/Frank-Mayer/photon/blob/84ef301/src/DOM/Router.ts#L40)
+[DOM/Router.ts:91](https://github.com/Frank-Mayer/photon/blob/fca38cd/src/DOM/Router.ts#L91)
 
 ___
 
@@ -96,7 +106,7 @@ The sub-page Frame.
 
 #### Defined in
 
-[DOM/Router.ts:28](https://github.com/Frank-Mayer/photon/blob/84ef301/src/DOM/Router.ts#L28)
+[DOM/Router.ts:66](https://github.com/Frank-Mayer/photon/blob/fca38cd/src/DOM/Router.ts#L66)
 
 ___
 
@@ -104,9 +114,11 @@ ___
 
 • `Protected` `Readonly` **homeAsEmpty**: `boolean`
 
+Set this to `true` if you want the home page to be displayed as website root, `false` if not (default is `true`)
+
 #### Defined in
 
-[DOM/Router.ts:37](https://github.com/Frank-Mayer/photon/blob/84ef301/src/DOM/Router.ts#L37)
+[DOM/Router.ts:81](https://github.com/Frank-Mayer/photon/blob/fca38cd/src/DOM/Router.ts#L81)
 
 ___
 
@@ -114,9 +126,11 @@ ___
 
 • `Protected` `Readonly` **homeSite**: `string`
 
+Home page (default is `"home"`).
+
 #### Defined in
 
-[DOM/Router.ts:39](https://github.com/Frank-Mayer/photon/blob/84ef301/src/DOM/Router.ts#L39)
+[DOM/Router.ts:86](https://github.com/Frank-Mayer/photon/blob/fca38cd/src/DOM/Router.ts#L86)
 
 ___
 
@@ -128,7 +142,7 @@ Currently loaded path on the Frame.
 
 #### Defined in
 
-[DOM/Router.ts:33](https://github.com/Frank-Mayer/photon/blob/84ef301/src/DOM/Router.ts#L33)
+[DOM/Router.ts:71](https://github.com/Frank-Mayer/photon/blob/fca38cd/src/DOM/Router.ts#L71)
 
 ___
 
@@ -139,6 +153,8 @@ ___
 #### Type declaration
 
 ▸ (`newPage`): `string`
+
+If the title of the tab should be updated with the subpage, put a function in here that returns the title.
 
 ##### Parameters
 
@@ -152,7 +168,7 @@ ___
 
 #### Defined in
 
-[DOM/Router.ts:41](https://github.com/Frank-Mayer/photon/blob/84ef301/src/DOM/Router.ts#L41)
+[DOM/Router.ts:96](https://github.com/Frank-Mayer/photon/blob/fca38cd/src/DOM/Router.ts#L96)
 
 ___
 
@@ -160,9 +176,11 @@ ___
 
 • `Protected` `Readonly` **siteNameClassPushElement**: `HTMLElement`
 
+the HTMLElement to push the current page title as class (default is document.body).
+
 #### Defined in
 
-[DOM/Router.ts:43](https://github.com/Frank-Mayer/photon/blob/84ef301/src/DOM/Router.ts#L43)
+[DOM/Router.ts:101](https://github.com/Frank-Mayer/photon/blob/fca38cd/src/DOM/Router.ts#L101)
 
 ___
 
@@ -170,9 +188,11 @@ ___
 
 • `Private` **sitemap**: `Set`<`string`\>
 
+Set of all available subpages
+
 #### Defined in
 
-[DOM/Router.ts:35](https://github.com/Frank-Mayer/photon/blob/84ef301/src/DOM/Router.ts#L35)
+[DOM/Router.ts:76](https://github.com/Frank-Mayer/photon/blob/fca38cd/src/DOM/Router.ts#L76)
 
 ## Methods
 
@@ -188,7 +208,7 @@ Gets the name of the page that should be displayed now
 
 #### Defined in
 
-[DOM/Router.ts:166](https://github.com/Frank-Mayer/photon/blob/84ef301/src/DOM/Router.ts#L166)
+[DOM/Router.ts:223](https://github.com/Frank-Mayer/photon/blob/fca38cd/src/DOM/Router.ts#L223)
 
 ___
 
@@ -204,7 +224,7 @@ the current subPage name
 
 #### Defined in
 
-[DOM/Router.ts:196](https://github.com/Frank-Mayer/photon/blob/84ef301/src/DOM/Router.ts#L196)
+[DOM/Router.ts:254](https://github.com/Frank-Mayer/photon/blob/fca38cd/src/DOM/Router.ts#L254)
 
 ___
 
@@ -212,7 +232,7 @@ ___
 
 ▸ `Private` **linkAnchorsToRouter**(`root`): `NodeListOf`<`HTMLAnchorElement`\>
 
-Links every anchor tags to the router
+Links every anchor tags to the Router
 
 #### Parameters
 
@@ -226,7 +246,7 @@ Links every anchor tags to the router
 
 #### Defined in
 
-[DOM/Router.ts:127](https://github.com/Frank-Mayer/photon/blob/84ef301/src/DOM/Router.ts#L127)
+[DOM/Router.ts:183](https://github.com/Frank-Mayer/photon/blob/fca38cd/src/DOM/Router.ts#L183)
 
 ___
 
@@ -248,7 +268,7 @@ Load special sub-page content if needed.
 
 #### Defined in
 
-[DOM/Router.ts:189](https://github.com/Frank-Mayer/photon/blob/84ef301/src/DOM/Router.ts#L189)
+[DOM/Router.ts:247](https://github.com/Frank-Mayer/photon/blob/fca38cd/src/DOM/Router.ts#L247)
 
 ___
 
@@ -268,7 +288,7 @@ ___
 
 #### Defined in
 
-[DOM/Router.ts:261](https://github.com/Frank-Mayer/photon/blob/84ef301/src/DOM/Router.ts#L261)
+[DOM/Router.ts:319](https://github.com/Frank-Mayer/photon/blob/fca38cd/src/DOM/Router.ts#L319)
 
 ___
 
@@ -290,7 +310,7 @@ ___
 
 #### Defined in
 
-[DOM/Router.ts:182](https://github.com/Frank-Mayer/photon/blob/84ef301/src/DOM/Router.ts#L182)
+[DOM/Router.ts:240](https://github.com/Frank-Mayer/photon/blob/fca38cd/src/DOM/Router.ts#L240)
 
 ___
 
@@ -298,7 +318,8 @@ ___
 
 ▸ `Protected` **pageTitleToStoreLocation**(`newPage`): `string`
 
-Converts a given page page title into a path
+Converts a given page page title into a path.
+
 Default subpage location: /content/*.html
 
 #### Parameters
@@ -313,7 +334,7 @@ Default subpage location: /content/*.html
 
 #### Defined in
 
-[DOM/Router.ts:175](https://github.com/Frank-Mayer/photon/blob/84ef301/src/DOM/Router.ts#L175)
+[DOM/Router.ts:233](https://github.com/Frank-Mayer/photon/blob/fca38cd/src/DOM/Router.ts#L233)
 
 ___
 
@@ -321,7 +342,7 @@ ___
 
 ▸ `Protected` **preloadSubpages**(): `void`
 
-Preload all subpages in cache
+Preload all subpages in cache if Router.saveData returns `false`
 
 #### Returns
 
@@ -329,7 +350,7 @@ Preload all subpages in cache
 
 #### Defined in
 
-[DOM/Router.ts:102](https://github.com/Frank-Mayer/photon/blob/84ef301/src/DOM/Router.ts#L102)
+[DOM/Router.ts:158](https://github.com/Frank-Mayer/photon/blob/fca38cd/src/DOM/Router.ts#L158)
 
 ___
 
@@ -351,7 +372,7 @@ Push a new location to the url without reloading the page.
 
 #### Defined in
 
-[DOM/Router.ts:270](https://github.com/Frank-Mayer/photon/blob/84ef301/src/DOM/Router.ts#L270)
+[DOM/Router.ts:328](https://github.com/Frank-Mayer/photon/blob/fca38cd/src/DOM/Router.ts#L328)
 
 ___
 
@@ -373,21 +394,7 @@ Replace the location url without reloading the page.
 
 #### Defined in
 
-[DOM/Router.ts:285](https://github.com/Frank-Mayer/photon/blob/84ef301/src/DOM/Router.ts#L285)
-
-___
-
-### saveData
-
-▸ `Protected` **saveData**(): `boolean`
-
-#### Returns
-
-`boolean`
-
-#### Defined in
-
-[DOM/Router.ts:83](https://github.com/Frank-Mayer/photon/blob/84ef301/src/DOM/Router.ts#L83)
+[DOM/Router.ts:343](https://github.com/Frank-Mayer/photon/blob/fca38cd/src/DOM/Router.ts#L343)
 
 ___
 
@@ -401,8 +408,8 @@ Injects the content of a given sub-page into the sub-page Frame.
 
 | Name | Type | Default value | Description |
 | :------ | :------ | :------ | :------ |
-| `newPage` | `string` | `undefined` | has to be listed in the sitemap. |
-| `setState` | `boolean` | `true` | should the url be set? Default is true. |
+| `newPage` | `string` | `undefined` | has to be listed in the `sitemap`. |
+| `setState` | `boolean` | `true` | should the url be set? Default is `true`. |
 
 #### Returns
 
@@ -410,4 +417,20 @@ Injects the content of a given sub-page into the sub-page Frame.
 
 #### Defined in
 
-[DOM/Router.ts:205](https://github.com/Frank-Mayer/photon/blob/84ef301/src/DOM/Router.ts#L205)
+[DOM/Router.ts:263](https://github.com/Frank-Mayer/photon/blob/fca38cd/src/DOM/Router.ts#L263)
+
+___
+
+### saveData
+
+▸ `Static` `Protected` **saveData**(): `boolean`
+
+Check wether or not to run the router in low data mode
+
+#### Returns
+
+`boolean`
+
+#### Defined in
+
+[DOM/Router.ts:139](https://github.com/Frank-Mayer/photon/blob/fca38cd/src/DOM/Router.ts#L139)
