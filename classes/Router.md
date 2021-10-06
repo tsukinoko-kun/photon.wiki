@@ -13,15 +13,23 @@ Standard settings require your subpages to be stored as HTML files in a "content
   ┗ 📜 baz.html
 ```
 
+You can change the file extension from html to something else like php using the `ext` setting.
+
 In addition, only paths of the main domain are routed (this can be overwritten using `getCurrentSubPageName` and `pageTitleToHref`).
 
-To do special things after the HTML-injection, you can overwrite `onInject` (this method is empty by default).
+To do special things after the HTML-injection, you can subscribe to the `injected` event:
+```typescript
+router.addEventListener("injected", (ev) => {
+  ...
+});
+```
 
-To link an anchor tag to the Router, add a `route` attribute with the name of the subpage.
+To link an anchor tag to the [`Router`](https://github.com/Frank-Mayer/photon/wiki/Router), add a `route` attribute with the name of the subpage.
 ```html
 <a route="about">Linked to /content/about.html</a>
 <a route="home" href="/">Linked to /content/home.html</a>
 ```
+
 If no `href` attribute is given, it will be added automatically using the `pageTitleToHref` method.
 
 You can specify the trigger of a routing anchor tag using the `trigger` attribute:
@@ -43,6 +51,8 @@ You can specify the trigger of a routing anchor tag using the `trigger` attribut
 
 ### Properties
 
+- [eventMap](Router.md#eventmap)
+- [ext](Router.md#ext)
 - [fallbackSite](Router.md#fallbacksite)
 - [frame](Router.md#frame)
 - [homeAsEmpty](Router.md#homeasempty)
@@ -54,17 +64,19 @@ You can specify the trigger of a routing anchor tag using the `trigger` attribut
 
 ### Methods
 
+- [addEventListener](Router.md#addeventlistener)
 - [getCurrentSubPageName](Router.md#getcurrentsubpagename)
 - [getPage](Router.md#getpage)
 - [linkAnchorsToRouter](Router.md#linkanchorstorouter)
-- [onInject](Router.md#oninject)
 - [onPopState](Router.md#onpopstate)
 - [pageTitleToHref](Router.md#pagetitletohref)
 - [pageTitleToStoreLocation](Router.md#pagetitletostorelocation)
 - [preloadSubpages](Router.md#preloadsubpages)
 - [pushState](Router.md#pushstate)
+- [removeEventListener](Router.md#removeeventlistener)
 - [replaceState](Router.md#replacestate)
 - [setPage](Router.md#setpage)
+- [triggerEvent](Router.md#triggerevent)
 - [saveData](Router.md#savedata)
 
 ## Constructors
@@ -82,9 +94,29 @@ You can specify the trigger of a routing anchor tag using the `trigger` attribut
 
 #### Defined in
 
-[DOM/Router.ts:106](https://github.com/Frank-Mayer/photon/blob/fca38cd/src/DOM/Router.ts#L106)
+[DOM/Router.ts:128](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/Router.ts#L128)
 
 ## Properties
+
+### eventMap
+
+• `Protected` `Readonly` **eventMap**: `Map`<``"injected"``, [(`ev`: [`RouterEvent`](RouterEvent.md)<`string`\>) => `any`, AddEventListenerOptions?][]\>
+
+#### Defined in
+
+[DOM/Router.ts:115](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/Router.ts#L115)
+
+___
+
+### ext
+
+• `Protected` `Readonly` **ext**: `string`
+
+#### Defined in
+
+[DOM/Router.ts:113](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/Router.ts#L113)
+
+___
 
 ### fallbackSite
 
@@ -94,7 +126,7 @@ The `HTMLElement` to push the current page title as class (default is `document.
 
 #### Defined in
 
-[DOM/Router.ts:91](https://github.com/Frank-Mayer/photon/blob/fca38cd/src/DOM/Router.ts#L91)
+[DOM/Router.ts:101](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/Router.ts#L101)
 
 ___
 
@@ -106,7 +138,7 @@ The sub-page Frame.
 
 #### Defined in
 
-[DOM/Router.ts:66](https://github.com/Frank-Mayer/photon/blob/fca38cd/src/DOM/Router.ts#L66)
+[DOM/Router.ts:76](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/Router.ts#L76)
 
 ___
 
@@ -118,7 +150,7 @@ Set this to `true` if you want the home page to be displayed as website root, `f
 
 #### Defined in
 
-[DOM/Router.ts:81](https://github.com/Frank-Mayer/photon/blob/fca38cd/src/DOM/Router.ts#L81)
+[DOM/Router.ts:91](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/Router.ts#L91)
 
 ___
 
@@ -130,7 +162,7 @@ Home page (default is `"home"`).
 
 #### Defined in
 
-[DOM/Router.ts:86](https://github.com/Frank-Mayer/photon/blob/fca38cd/src/DOM/Router.ts#L86)
+[DOM/Router.ts:96](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/Router.ts#L96)
 
 ___
 
@@ -142,7 +174,7 @@ Currently loaded path on the Frame.
 
 #### Defined in
 
-[DOM/Router.ts:71](https://github.com/Frank-Mayer/photon/blob/fca38cd/src/DOM/Router.ts#L71)
+[DOM/Router.ts:81](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/Router.ts#L81)
 
 ___
 
@@ -168,7 +200,7 @@ If the title of the tab should be updated with the subpage, put a function in he
 
 #### Defined in
 
-[DOM/Router.ts:96](https://github.com/Frank-Mayer/photon/blob/fca38cd/src/DOM/Router.ts#L96)
+[DOM/Router.ts:106](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/Router.ts#L106)
 
 ___
 
@@ -180,7 +212,7 @@ the HTMLElement to push the current page title as class (default is document.bod
 
 #### Defined in
 
-[DOM/Router.ts:101](https://github.com/Frank-Mayer/photon/blob/fca38cd/src/DOM/Router.ts#L101)
+[DOM/Router.ts:111](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/Router.ts#L111)
 
 ___
 
@@ -192,9 +224,37 @@ Set of all available subpages
 
 #### Defined in
 
-[DOM/Router.ts:76](https://github.com/Frank-Mayer/photon/blob/fca38cd/src/DOM/Router.ts#L76)
+[DOM/Router.ts:86](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/Router.ts#L86)
 
 ## Methods
+
+### addEventListener
+
+▸ **addEventListener**<`K`\>(`type`, `listener`, `options?`): `void`
+
+#### Type parameters
+
+| Name | Type |
+| :------ | :------ |
+| `K` | extends ``"injected"`` |
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `type` | `K` |
+| `listener` | (`ev`: [`RouterEventMap`](../interfaces/RouterEventMap.md)[`K`]) => `any` |
+| `options?` | `AddEventListenerOptions` |
+
+#### Returns
+
+`void`
+
+#### Defined in
+
+[DOM/Router.ts:377](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/Router.ts#L377)
+
+___
 
 ### getCurrentSubPageName
 
@@ -208,7 +268,7 @@ Gets the name of the page that should be displayed now
 
 #### Defined in
 
-[DOM/Router.ts:223](https://github.com/Frank-Mayer/photon/blob/fca38cd/src/DOM/Router.ts#L223)
+[DOM/Router.ts:247](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/Router.ts#L247)
 
 ___
 
@@ -224,7 +284,7 @@ the current subPage name
 
 #### Defined in
 
-[DOM/Router.ts:254](https://github.com/Frank-Mayer/photon/blob/fca38cd/src/DOM/Router.ts#L254)
+[DOM/Router.ts:271](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/Router.ts#L271)
 
 ___
 
@@ -246,29 +306,7 @@ Links every anchor tags to the Router
 
 #### Defined in
 
-[DOM/Router.ts:183](https://github.com/Frank-Mayer/photon/blob/fca38cd/src/DOM/Router.ts#L183)
-
-___
-
-### onInject
-
-▸ `Protected` **onInject**(`_newPage`): `void`
-
-Load special sub-page content if needed.
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `_newPage` | `string` |
-
-#### Returns
-
-`void`
-
-#### Defined in
-
-[DOM/Router.ts:247](https://github.com/Frank-Mayer/photon/blob/fca38cd/src/DOM/Router.ts#L247)
+[DOM/Router.ts:207](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/Router.ts#L207)
 
 ___
 
@@ -288,7 +326,7 @@ ___
 
 #### Defined in
 
-[DOM/Router.ts:319](https://github.com/Frank-Mayer/photon/blob/fca38cd/src/DOM/Router.ts#L319)
+[DOM/Router.ts:345](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/Router.ts#L345)
 
 ___
 
@@ -310,7 +348,7 @@ ___
 
 #### Defined in
 
-[DOM/Router.ts:240](https://github.com/Frank-Mayer/photon/blob/fca38cd/src/DOM/Router.ts#L240)
+[DOM/Router.ts:264](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/Router.ts#L264)
 
 ___
 
@@ -334,7 +372,7 @@ Default subpage location: /content/*.html
 
 #### Defined in
 
-[DOM/Router.ts:233](https://github.com/Frank-Mayer/photon/blob/fca38cd/src/DOM/Router.ts#L233)
+[DOM/Router.ts:257](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/Router.ts#L257)
 
 ___
 
@@ -350,7 +388,7 @@ Preload all subpages in cache if Router.saveData returns `false`
 
 #### Defined in
 
-[DOM/Router.ts:158](https://github.com/Frank-Mayer/photon/blob/fca38cd/src/DOM/Router.ts#L158)
+[DOM/Router.ts:182](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/Router.ts#L182)
 
 ___
 
@@ -372,7 +410,35 @@ Push a new location to the url without reloading the page.
 
 #### Defined in
 
-[DOM/Router.ts:328](https://github.com/Frank-Mayer/photon/blob/fca38cd/src/DOM/Router.ts#L328)
+[DOM/Router.ts:354](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/Router.ts#L354)
+
+___
+
+### removeEventListener
+
+▸ **removeEventListener**<`K`\>(`type`, `listener`, `options?`): `void`
+
+#### Type parameters
+
+| Name | Type |
+| :------ | :------ |
+| `K` | extends ``"injected"`` |
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `type` | `K` |
+| `listener` | (`ev`: [`RouterEventMap`](../interfaces/RouterEventMap.md)[`K`]) => `any` |
+| `options?` | `AddEventListenerOptions` |
+
+#### Returns
+
+`void`
+
+#### Defined in
+
+[DOM/Router.ts:390](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/Router.ts#L390)
 
 ___
 
@@ -394,7 +460,7 @@ Replace the location url without reloading the page.
 
 #### Defined in
 
-[DOM/Router.ts:343](https://github.com/Frank-Mayer/photon/blob/fca38cd/src/DOM/Router.ts#L343)
+[DOM/Router.ts:369](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/Router.ts#L369)
 
 ___
 
@@ -417,7 +483,37 @@ Injects the content of a given sub-page into the sub-page Frame.
 
 #### Defined in
 
-[DOM/Router.ts:263](https://github.com/Frank-Mayer/photon/blob/fca38cd/src/DOM/Router.ts#L263)
+[DOM/Router.ts:280](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/Router.ts#L280)
+
+___
+
+### triggerEvent
+
+▸ `Private` **triggerEvent**<`K`\>(`type`, `cancelable`, `isTrusted`, `value`, `originalEvent?`): `void`
+
+#### Type parameters
+
+| Name | Type |
+| :------ | :------ |
+| `K` | extends ``"injected"`` |
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `type` | `K` |
+| `cancelable` | `boolean` |
+| `isTrusted` | `boolean` |
+| `value` | `any` |
+| `originalEvent?` | `Event` |
+
+#### Returns
+
+`void`
+
+#### Defined in
+
+[DOM/Router.ts:408](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/Router.ts#L408)
 
 ___
 
@@ -433,4 +529,4 @@ Check wether or not to run the router in low data mode
 
 #### Defined in
 
-[DOM/Router.ts:139](https://github.com/Frank-Mayer/photon/blob/fca38cd/src/DOM/Router.ts#L139)
+[DOM/Router.ts:163](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/Router.ts#L163)

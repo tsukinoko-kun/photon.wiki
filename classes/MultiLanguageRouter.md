@@ -2,7 +2,7 @@
 
 # Class: MultiLanguageRouter
 
-The `MultiLanguageRouter` is an extension of `Router` that supports multilingual pages.
+The `MultiLanguageRouter` is an extension of [`Router`](https://github.com/Frank-Mayer/photon/wiki/Router) that supports multilingual pages.
 
 With the default settings, there must be folders for each language in the content folder, which is located in the root directory. Place all subpages as HTML files in each language folder.
 
@@ -40,6 +40,8 @@ Apart from that, `MultiLanguageRouter` behaves exactly like [`Router`](https://g
 ### Properties
 
 - [defaultLanguage](MultiLanguageRouter.md#defaultlanguage)
+- [eventMap](MultiLanguageRouter.md#eventmap)
+- [ext](MultiLanguageRouter.md#ext)
 - [fallbackSite](MultiLanguageRouter.md#fallbacksite)
 - [frame](MultiLanguageRouter.md#frame)
 - [homeAsEmpty](MultiLanguageRouter.md#homeasempty)
@@ -52,15 +54,16 @@ Apart from that, `MultiLanguageRouter` behaves exactly like [`Router`](https://g
 
 ### Methods
 
+- [addEventListener](MultiLanguageRouter.md#addeventlistener)
 - [getCurrentSubPageName](MultiLanguageRouter.md#getcurrentsubpagename)
 - [getLang](MultiLanguageRouter.md#getlang)
 - [getPage](MultiLanguageRouter.md#getpage)
-- [onInject](MultiLanguageRouter.md#oninject)
 - [onPopState](MultiLanguageRouter.md#onpopstate)
 - [pageTitleToHref](MultiLanguageRouter.md#pagetitletohref)
 - [pageTitleToStoreLocation](MultiLanguageRouter.md#pagetitletostorelocation)
 - [preloadSubpages](MultiLanguageRouter.md#preloadsubpages)
 - [pushState](MultiLanguageRouter.md#pushstate)
+- [removeEventListener](MultiLanguageRouter.md#removeeventlistener)
 - [replaceState](MultiLanguageRouter.md#replacestate)
 - [setPage](MultiLanguageRouter.md#setpage)
 - [updateDocLang](MultiLanguageRouter.md#updatedoclang)
@@ -85,7 +88,7 @@ Apart from that, `MultiLanguageRouter` behaves exactly like [`Router`](https://g
 
 #### Defined in
 
-[DOM/MultiLanguageRouter.ts:235](https://github.com/Frank-Mayer/photon/blob/fca38cd/src/DOM/MultiLanguageRouter.ts#L235)
+[DOM/MultiLanguageRouter.ts:235](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/MultiLanguageRouter.ts#L235)
 
 ## Properties
 
@@ -97,7 +100,35 @@ Fallback language if auto detection failed
 
 #### Defined in
 
-[DOM/MultiLanguageRouter.ts:233](https://github.com/Frank-Mayer/photon/blob/fca38cd/src/DOM/MultiLanguageRouter.ts#L233)
+[DOM/MultiLanguageRouter.ts:233](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/MultiLanguageRouter.ts#L233)
+
+___
+
+### eventMap
+
+• `Protected` `Readonly` **eventMap**: `Map`<``"injected"``, [(`ev`: [`RouterEvent`](RouterEvent.md)<`string`\>) => `any`, AddEventListenerOptions?][]\>
+
+#### Inherited from
+
+[Router](Router.md).[eventMap](Router.md#eventmap)
+
+#### Defined in
+
+[DOM/Router.ts:115](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/Router.ts#L115)
+
+___
+
+### ext
+
+• `Protected` `Readonly` **ext**: `string`
+
+#### Inherited from
+
+[Router](Router.md).[ext](Router.md#ext)
+
+#### Defined in
+
+[DOM/Router.ts:113](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/Router.ts#L113)
 
 ___
 
@@ -113,7 +144,7 @@ The `HTMLElement` to push the current page title as class (default is `document.
 
 #### Defined in
 
-[DOM/Router.ts:91](https://github.com/Frank-Mayer/photon/blob/fca38cd/src/DOM/Router.ts#L91)
+[DOM/Router.ts:101](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/Router.ts#L101)
 
 ___
 
@@ -129,7 +160,7 @@ The sub-page Frame.
 
 #### Defined in
 
-[DOM/Router.ts:66](https://github.com/Frank-Mayer/photon/blob/fca38cd/src/DOM/Router.ts#L66)
+[DOM/Router.ts:76](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/Router.ts#L76)
 
 ___
 
@@ -145,7 +176,7 @@ Set this to `true` if you want the home page to be displayed as website root, `f
 
 #### Defined in
 
-[DOM/Router.ts:81](https://github.com/Frank-Mayer/photon/blob/fca38cd/src/DOM/Router.ts#L81)
+[DOM/Router.ts:91](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/Router.ts#L91)
 
 ___
 
@@ -161,7 +192,7 @@ Home page (default is `"home"`).
 
 #### Defined in
 
-[DOM/Router.ts:86](https://github.com/Frank-Mayer/photon/blob/fca38cd/src/DOM/Router.ts#L86)
+[DOM/Router.ts:96](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/Router.ts#L96)
 
 ___
 
@@ -173,7 +204,7 @@ Current applied language
 
 #### Defined in
 
-[DOM/MultiLanguageRouter.ts:229](https://github.com/Frank-Mayer/photon/blob/fca38cd/src/DOM/MultiLanguageRouter.ts#L229)
+[DOM/MultiLanguageRouter.ts:229](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/MultiLanguageRouter.ts#L229)
 
 ___
 
@@ -185,7 +216,7 @@ ___
 
 #### Defined in
 
-[DOM/MultiLanguageRouter.ts:231](https://github.com/Frank-Mayer/photon/blob/fca38cd/src/DOM/MultiLanguageRouter.ts#L231)
+[DOM/MultiLanguageRouter.ts:231](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/MultiLanguageRouter.ts#L231)
 
 ___
 
@@ -201,7 +232,7 @@ Currently loaded path on the Frame.
 
 #### Defined in
 
-[DOM/Router.ts:71](https://github.com/Frank-Mayer/photon/blob/fca38cd/src/DOM/Router.ts#L71)
+[DOM/Router.ts:81](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/Router.ts#L81)
 
 ___
 
@@ -231,7 +262,7 @@ If the title of the tab should be updated with the subpage, put a function in he
 
 #### Defined in
 
-[DOM/Router.ts:96](https://github.com/Frank-Mayer/photon/blob/fca38cd/src/DOM/Router.ts#L96)
+[DOM/Router.ts:106](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/Router.ts#L106)
 
 ___
 
@@ -247,9 +278,41 @@ the HTMLElement to push the current page title as class (default is document.bod
 
 #### Defined in
 
-[DOM/Router.ts:101](https://github.com/Frank-Mayer/photon/blob/fca38cd/src/DOM/Router.ts#L101)
+[DOM/Router.ts:111](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/Router.ts#L111)
 
 ## Methods
+
+### addEventListener
+
+▸ **addEventListener**<`K`\>(`type`, `listener`, `options?`): `void`
+
+#### Type parameters
+
+| Name | Type |
+| :------ | :------ |
+| `K` | extends ``"injected"`` |
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `type` | `K` |
+| `listener` | (`ev`: [`RouterEventMap`](../interfaces/RouterEventMap.md)[`K`]) => `any` |
+| `options?` | `AddEventListenerOptions` |
+
+#### Returns
+
+`void`
+
+#### Inherited from
+
+[Router](Router.md).[addEventListener](Router.md#addeventlistener)
+
+#### Defined in
+
+[DOM/Router.ts:377](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/Router.ts#L377)
+
+___
 
 ### getCurrentSubPageName
 
@@ -267,7 +330,7 @@ Gets the name of the page that should be displayed now
 
 #### Defined in
 
-[DOM/MultiLanguageRouter.ts:286](https://github.com/Frank-Mayer/photon/blob/fca38cd/src/DOM/MultiLanguageRouter.ts#L286)
+[DOM/MultiLanguageRouter.ts:286](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/MultiLanguageRouter.ts#L286)
 
 ___
 
@@ -283,7 +346,7 @@ Find language to use
 
 #### Defined in
 
-[DOM/MultiLanguageRouter.ts:253](https://github.com/Frank-Mayer/photon/blob/fca38cd/src/DOM/MultiLanguageRouter.ts#L253)
+[DOM/MultiLanguageRouter.ts:253](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/MultiLanguageRouter.ts#L253)
 
 ___
 
@@ -303,33 +366,7 @@ the current subPage name
 
 #### Defined in
 
-[DOM/Router.ts:254](https://github.com/Frank-Mayer/photon/blob/fca38cd/src/DOM/Router.ts#L254)
-
-___
-
-### onInject
-
-▸ `Protected` **onInject**(`_newPage`): `void`
-
-Load special sub-page content if needed.
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `_newPage` | `string` |
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[Router](Router.md).[onInject](Router.md#oninject)
-
-#### Defined in
-
-[DOM/Router.ts:247](https://github.com/Frank-Mayer/photon/blob/fca38cd/src/DOM/Router.ts#L247)
+[DOM/Router.ts:271](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/Router.ts#L271)
 
 ___
 
@@ -353,7 +390,7 @@ ___
 
 #### Defined in
 
-[DOM/Router.ts:319](https://github.com/Frank-Mayer/photon/blob/fca38cd/src/DOM/Router.ts#L319)
+[DOM/Router.ts:345](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/Router.ts#L345)
 
 ___
 
@@ -379,7 +416,7 @@ ___
 
 #### Defined in
 
-[DOM/MultiLanguageRouter.ts:300](https://github.com/Frank-Mayer/photon/blob/fca38cd/src/DOM/MultiLanguageRouter.ts#L300)
+[DOM/MultiLanguageRouter.ts:300](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/MultiLanguageRouter.ts#L300)
 
 ___
 
@@ -407,7 +444,7 @@ Default subpage location: /content/{language}/*.html
 
 #### Defined in
 
-[DOM/MultiLanguageRouter.ts:309](https://github.com/Frank-Mayer/photon/blob/fca38cd/src/DOM/MultiLanguageRouter.ts#L309)
+[DOM/MultiLanguageRouter.ts:309](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/MultiLanguageRouter.ts#L309)
 
 ___
 
@@ -427,7 +464,7 @@ Preload all subpages in cache if Router.saveData returns `false`
 
 #### Defined in
 
-[DOM/Router.ts:158](https://github.com/Frank-Mayer/photon/blob/fca38cd/src/DOM/Router.ts#L158)
+[DOM/Router.ts:182](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/Router.ts#L182)
 
 ___
 
@@ -453,7 +490,39 @@ Push a new location to the url without reloading the page.
 
 #### Defined in
 
-[DOM/Router.ts:328](https://github.com/Frank-Mayer/photon/blob/fca38cd/src/DOM/Router.ts#L328)
+[DOM/Router.ts:354](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/Router.ts#L354)
+
+___
+
+### removeEventListener
+
+▸ **removeEventListener**<`K`\>(`type`, `listener`, `options?`): `void`
+
+#### Type parameters
+
+| Name | Type |
+| :------ | :------ |
+| `K` | extends ``"injected"`` |
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `type` | `K` |
+| `listener` | (`ev`: [`RouterEventMap`](../interfaces/RouterEventMap.md)[`K`]) => `any` |
+| `options?` | `AddEventListenerOptions` |
+
+#### Returns
+
+`void`
+
+#### Inherited from
+
+[Router](Router.md).[removeEventListener](Router.md#removeeventlistener)
+
+#### Defined in
+
+[DOM/Router.ts:390](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/Router.ts#L390)
 
 ___
 
@@ -479,7 +548,7 @@ Replace the location url without reloading the page.
 
 #### Defined in
 
-[DOM/Router.ts:343](https://github.com/Frank-Mayer/photon/blob/fca38cd/src/DOM/Router.ts#L343)
+[DOM/Router.ts:369](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/Router.ts#L369)
 
 ___
 
@@ -506,7 +575,7 @@ Injects the content of a given sub-page into the sub-page Frame.
 
 #### Defined in
 
-[DOM/Router.ts:263](https://github.com/Frank-Mayer/photon/blob/fca38cd/src/DOM/Router.ts#L263)
+[DOM/Router.ts:280](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/Router.ts#L280)
 
 ___
 
@@ -526,7 +595,7 @@ ___
 
 #### Defined in
 
-[DOM/MultiLanguageRouter.ts:294](https://github.com/Frank-Mayer/photon/blob/fca38cd/src/DOM/MultiLanguageRouter.ts#L294)
+[DOM/MultiLanguageRouter.ts:294](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/MultiLanguageRouter.ts#L294)
 
 ___
 
@@ -546,4 +615,4 @@ Check wether or not to run the router in low data mode
 
 #### Defined in
 
-[DOM/Router.ts:139](https://github.com/Frank-Mayer/photon/blob/fca38cd/src/DOM/Router.ts#L139)
+[DOM/Router.ts:163](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/Router.ts#L163)
