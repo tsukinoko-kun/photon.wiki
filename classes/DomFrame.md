@@ -42,14 +42,14 @@ Inject code from another html-file into an existing HTMLElement.
 
 #### Parameters
 
-| Name | Type | Default value | Description |
-| :------ | :------ | :------ | :------ |
-| `selector` | `string` | `undefined` | DOM query selector for the target Element |
-| `basePath` | `string` | `"/"` | the root location used to resolve the requested files (default is server root) |
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `selector` | `string` | DOM query selector for the target Element |
+| `basePath` | `string` | the root location used to resolve the requested files (default is server root) |
 
 #### Defined in
 
-[DOM/DomFrame.ts:24](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/DomFrame.ts#L24)
+[DOM/DomFrame.ts:24](https://github.com/Frank-Mayer/photon/blob/1902770/DOM/DomFrame.ts#L24)
 
 ## Properties
 
@@ -59,7 +59,7 @@ Inject code from another html-file into an existing HTMLElement.
 
 #### Defined in
 
-[DOM/DomFrame.ts:8](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/DomFrame.ts#L8)
+[DOM/DomFrame.ts:8](https://github.com/Frank-Mayer/photon/blob/1902770/DOM/DomFrame.ts#L8)
 
 ___
 
@@ -69,7 +69,7 @@ ___
 
 #### Defined in
 
-[DOM/DomFrame.ts:9](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/DomFrame.ts#L9)
+[DOM/DomFrame.ts:9](https://github.com/Frank-Mayer/photon/blob/1902770/DOM/DomFrame.ts#L9)
 
 ___
 
@@ -79,7 +79,7 @@ ___
 
 #### Defined in
 
-[DOM/DomFrame.ts:7](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/DomFrame.ts#L7)
+[DOM/DomFrame.ts:7](https://github.com/Frank-Mayer/photon/blob/1902770/DOM/DomFrame.ts#L7)
 
 ___
 
@@ -91,7 +91,7 @@ Options to be used at the fetch request.
 
 #### Defined in
 
-[DOM/DomFrame.ts:14](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/DomFrame.ts#L14)
+[DOM/DomFrame.ts:14](https://github.com/Frank-Mayer/photon/blob/1902770/DOM/DomFrame.ts#L14)
 
 ## Methods
 
@@ -115,7 +115,7 @@ Appends an event listener for events whose type attribute value is type. The cal
 
 #### Defined in
 
-[DOM/DomFrame.ts:167](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/DomFrame.ts#L167)
+[DOM/DomFrame.ts:167](https://github.com/Frank-Mayer/photon/blob/1902770/DOM/DomFrame.ts#L167)
 
 ___
 
@@ -140,7 +140,7 @@ the created Animation object instance.
 
 #### Defined in
 
-[DOM/DomFrame.ts:149](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/DomFrame.ts#L149)
+[DOM/DomFrame.ts:149](https://github.com/Frank-Mayer/photon/blob/1902770/DOM/DomFrame.ts#L149)
 
 ___
 
@@ -156,7 +156,7 @@ Clear the frames content.
 
 #### Defined in
 
-[DOM/DomFrame.ts:109](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/DomFrame.ts#L109)
+[DOM/DomFrame.ts:109](https://github.com/Frank-Mayer/photon/blob/1902770/DOM/DomFrame.ts#L109)
 
 ___
 
@@ -172,7 +172,7 @@ an `Array` of all `Animation` objects currently in effect whose target elements 
 
 #### Defined in
 
-[DOM/DomFrame.ts:159](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/DomFrame.ts#L159)
+[DOM/DomFrame.ts:159](https://github.com/Frank-Mayer/photon/blob/1902770/DOM/DomFrame.ts#L159)
 
 ___
 
@@ -188,7 +188,7 @@ Returns a `DOMRect` object providing information about the size of an element an
 
 #### Defined in
 
-[DOM/DomFrame.ts:125](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/DomFrame.ts#L125)
+[DOM/DomFrame.ts:125](https://github.com/Frank-Mayer/photon/blob/1902770/DOM/DomFrame.ts#L125)
 
 ___
 
@@ -204,7 +204,7 @@ Allows for manipulation of element's class content attribute as a set of whitesp
 
 #### Defined in
 
-[DOM/DomFrame.ts:189](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/DomFrame.ts#L189)
+[DOM/DomFrame.ts:189](https://github.com/Frank-Mayer/photon/blob/1902770/DOM/DomFrame.ts#L189)
 
 ___
 
@@ -220,7 +220,7 @@ Returns a collection of `DOMRect` objects (`DOMRectList`) that indicate the boun
 
 #### Defined in
 
-[DOM/DomFrame.ts:132](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/DomFrame.ts#L132)
+[DOM/DomFrame.ts:132](https://github.com/Frank-Mayer/photon/blob/1902770/DOM/DomFrame.ts#L132)
 
 ___
 
@@ -236,7 +236,7 @@ Returns a reference to the `HTMLElement` that is controlled by this `DomFrame`
 
 #### Defined in
 
-[DOM/DomFrame.ts:139](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/DomFrame.ts#L139)
+[DOM/DomFrame.ts:139](https://github.com/Frank-Mayer/photon/blob/1902770/DOM/DomFrame.ts#L139)
 
 ___
 
@@ -252,7 +252,7 @@ returns a copy of the request options used for components and subpages
 
 #### Defined in
 
-[DOM/DomFrame.ts:45](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/DomFrame.ts#L45)
+[DOM/DomFrame.ts:45](https://github.com/Frank-Mayer/photon/blob/1902770/DOM/DomFrame.ts#L45)
 
 ___
 
@@ -268,7 +268,7 @@ Returns the `CSSStyleDeclaration`of the HTMLElement this `DomFrame` is controlli
 
 #### Defined in
 
-[DOM/DomFrame.ts:182](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/DomFrame.ts#L182)
+[DOM/DomFrame.ts:182](https://github.com/Frank-Mayer/photon/blob/1902770/DOM/DomFrame.ts#L182)
 
 ___
 
@@ -290,7 +290,7 @@ Gets the content at the specified path on the server and injects it into the Fra
 
 #### Defined in
 
-[DOM/DomFrame.ts:52](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/DomFrame.ts#L52)
+[DOM/DomFrame.ts:52](https://github.com/Frank-Mayer/photon/blob/1902770/DOM/DomFrame.ts#L52)
 
 ___
 
@@ -313,7 +313,7 @@ Set the `innerHTML` as string manually
 
 #### Defined in
 
-[DOM/DomFrame.ts:102](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/DomFrame.ts#L102)
+[DOM/DomFrame.ts:102](https://github.com/Frank-Mayer/photon/blob/1902770/DOM/DomFrame.ts#L102)
 
 ___
 
@@ -335,7 +335,7 @@ Scrolls the element's parent container to make shure that the element on which t
 
 #### Defined in
 
-[DOM/DomFrame.ts:117](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/DomFrame.ts#L117)
+[DOM/DomFrame.ts:117](https://github.com/Frank-Mayer/photon/blob/1902770/DOM/DomFrame.ts#L117)
 
 ___
 
@@ -359,4 +359,4 @@ for security reasons the `mode` will always be `"same-origin"`
 
 #### Defined in
 
-[DOM/DomFrame.ts:38](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/DomFrame.ts#L38)
+[DOM/DomFrame.ts:38](https://github.com/Frank-Mayer/photon/blob/1902770/DOM/DomFrame.ts#L38)

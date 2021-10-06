@@ -46,7 +46,7 @@
 
 #### Defined in
 
-[DOM/Router.ts:6](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/Router.ts#L6)
+[DOM/Router.ts:6](https://github.com/Frank-Mayer/photon/blob/1902770/DOM/Router.ts#L6)
 
 ___
 
@@ -58,7 +58,7 @@ ___
 
 #### Defined in
 
-[DOM/MultiLanguageRouter.ts:6](https://github.com/Frank-Mayer/photon/blob/dfc9df9/DOM/MultiLanguageRouter.ts#L6)
+[DOM/MultiLanguageRouter.ts:6](https://github.com/Frank-Mayer/photon/blob/1902770/DOM/MultiLanguageRouter.ts#L6)
 
 ## Functions
 
@@ -80,7 +80,7 @@ ___
 
 #### Defined in
 
-[Timing.ts:6](https://github.com/Frank-Mayer/photon/blob/dfc9df9/Timing.ts#L6)
+[Timing.ts:6](https://github.com/Frank-Mayer/photon/blob/1902770/Timing.ts#L6)
 
 ___
 
@@ -111,7 +111,7 @@ The doOnce function executes a callback only one time
 
 #### Defined in
 
-[Timing.ts:38](https://github.com/Frank-Mayer/photon/blob/dfc9df9/Timing.ts#L38)
+[Timing.ts:38](https://github.com/Frank-Mayer/photon/blob/1902770/Timing.ts#L38)
 
 ___
 
@@ -134,7 +134,7 @@ Simple 32 bit hash.
 
 #### Defined in
 
-[Math/hash.ts:5](https://github.com/Frank-Mayer/photon/blob/dfc9df9/Math/hash.ts#L5)
+[Math/hash.ts:5](https://github.com/Frank-Mayer/photon/blob/1902770/Math/hash.ts#L5)
 
 ___
 
@@ -156,7 +156,7 @@ SHA-1 160 bit hash.
 
 #### Defined in
 
-[Math/hash.ts:31](https://github.com/Frank-Mayer/photon/blob/dfc9df9/Math/hash.ts#L31)
+[Math/hash.ts:31](https://github.com/Frank-Mayer/photon/blob/1902770/Math/hash.ts#L31)
 
 ___
 
@@ -181,4 +181,4 @@ Sets a timer that will get reset on the next call
 
 #### Defined in
 
-[Timing.ts:16](https://github.com/Frank-Mayer/photon/blob/dfc9df9/Timing.ts#L16)
+[Timing.ts:16](https://github.com/Frank-Mayer/photon/blob/1902770/Timing.ts#L16)
