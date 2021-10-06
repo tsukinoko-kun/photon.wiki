@@ -1,4 +1,4 @@
-[@frank-mayer/photon](../README.md) / [Exports](../modules.md) / MultiLanguageRouter
+[@frank-mayer/photon](../README) / [Exports](../modules) / MultiLanguageRouter
 
 # Class: MultiLanguageRouter
 
@@ -27,7 +27,7 @@ Apart from that, `MultiLanguageRouter` behaves exactly like [`Router`](https://g
 
 ## Hierarchy
 
-- [`Router`](Router.md)
+- [`Router`](Router)
 
   ↳ **`MultiLanguageRouter`**
 
@@ -35,39 +35,39 @@ Apart from that, `MultiLanguageRouter` behaves exactly like [`Router`](https://g
 
 ### Constructors
 
-- [constructor](MultiLanguageRouter.md#constructor)
+- [constructor](MultiLanguageRouter#constructor)
 
 ### Properties
 
-- [defaultLanguage](MultiLanguageRouter.md#defaultlanguage)
-- [eventMap](MultiLanguageRouter.md#eventmap)
-- [ext](MultiLanguageRouter.md#ext)
-- [fallbackSite](MultiLanguageRouter.md#fallbacksite)
-- [frame](MultiLanguageRouter.md#frame)
-- [homeAsEmpty](MultiLanguageRouter.md#homeasempty)
-- [homeSite](MultiLanguageRouter.md#homesite)
-- [lang](MultiLanguageRouter.md#lang)
-- [languages](MultiLanguageRouter.md#languages)
-- [lastLocation](MultiLanguageRouter.md#lastlocation)
-- [setWindowTitle](MultiLanguageRouter.md#setwindowtitle)
-- [siteNameClassPushElement](MultiLanguageRouter.md#sitenameclasspushelement)
+- [defaultLanguage](MultiLanguageRouter#defaultlanguage)
+- [eventMap](MultiLanguageRouter#eventmap)
+- [ext](MultiLanguageRouter#ext)
+- [fallbackSite](MultiLanguageRouter#fallbacksite)
+- [frame](MultiLanguageRouter#frame)
+- [homeAsEmpty](MultiLanguageRouter#homeasempty)
+- [homeSite](MultiLanguageRouter#homesite)
+- [lang](MultiLanguageRouter#lang)
+- [languages](MultiLanguageRouter#languages)
+- [lastLocation](MultiLanguageRouter#lastlocation)
+- [setWindowTitle](MultiLanguageRouter#setwindowtitle)
+- [siteNameClassPushElement](MultiLanguageRouter#sitenameclasspushelement)
 
 ### Methods
 
-- [addEventListener](MultiLanguageRouter.md#addeventlistener)
-- [getCurrentSubPageName](MultiLanguageRouter.md#getcurrentsubpagename)
-- [getLang](MultiLanguageRouter.md#getlang)
-- [getPage](MultiLanguageRouter.md#getpage)
-- [onPopState](MultiLanguageRouter.md#onpopstate)
-- [pageTitleToHref](MultiLanguageRouter.md#pagetitletohref)
-- [pageTitleToStoreLocation](MultiLanguageRouter.md#pagetitletostorelocation)
-- [preloadSubpages](MultiLanguageRouter.md#preloadsubpages)
-- [pushState](MultiLanguageRouter.md#pushstate)
-- [removeEventListener](MultiLanguageRouter.md#removeeventlistener)
-- [replaceState](MultiLanguageRouter.md#replacestate)
-- [setPage](MultiLanguageRouter.md#setpage)
-- [updateDocLang](MultiLanguageRouter.md#updatedoclang)
-- [saveData](MultiLanguageRouter.md#savedata)
+- [addEventListener](MultiLanguageRouter#addeventlistener)
+- [getCurrentSubPageName](MultiLanguageRouter#getcurrentsubpagename)
+- [getLang](MultiLanguageRouter#getlang)
+- [getPage](MultiLanguageRouter#getpage)
+- [onPopState](MultiLanguageRouter#onpopstate)
+- [pageTitleToHref](MultiLanguageRouter#pagetitletohref)
+- [pageTitleToStoreLocation](MultiLanguageRouter#pagetitletostorelocation)
+- [preloadSubpages](MultiLanguageRouter#preloadsubpages)
+- [pushState](MultiLanguageRouter#pushstate)
+- [removeEventListener](MultiLanguageRouter#removeeventlistener)
+- [replaceState](MultiLanguageRouter#replacestate)
+- [setPage](MultiLanguageRouter#setpage)
+- [updateDocLang](MultiLanguageRouter#updatedoclang)
+- [saveData](MultiLanguageRouter#savedata)
 
 ## Constructors
 
@@ -79,12 +79,12 @@ Apart from that, `MultiLanguageRouter` behaves exactly like [`Router`](https://g
 
 | Name | Type |
 | :------ | :------ |
-| `options` | [`MultiLanguageRouterOptions`](../interfaces/MultiLanguageRouterOptions.md) |
-| `additionalOptions` | [`AdditionalOptions`](../modules.md#additionaloptions) |
+| `options` | [`MultiLanguageRouterOptions`](../interfaces/MultiLanguageRouterOptions) |
+| `additionalOptions` | [`AdditionalOptions`](../modules#additionaloptions) |
 
 #### Overrides
 
-[Router](Router.md).[constructor](Router.md#constructor)
+[Router](Router).[constructor](Router#constructor)
 
 #### Defined in
 
@@ -94,7 +94,7 @@ Apart from that, `MultiLanguageRouter` behaves exactly like [`Router`](https://g
 
 ### defaultLanguage
 
-• `Protected` **defaultLanguage**: [`language`](../modules.md#language)
+• `Protected` **defaultLanguage**: [`language`](../modules#language)
 
 Fallback language if auto detection failed
 
@@ -106,11 +106,11 @@ ___
 
 ### eventMap
 
-• `Protected` `Readonly` **eventMap**: `Map`<``"injected"``, [(`ev`: [`RouterEvent`](RouterEvent.md)<`string`\>) => `any`, AddEventListenerOptions?][]\>
+• `Protected` `Readonly` **eventMap**: `Map`<``"injected"``, [(`ev`: [`RouterEvent`](RouterEvent)<`string`\>) => `any`, AddEventListenerOptions?][]\>
 
 #### Inherited from
 
-[Router](Router.md).[eventMap](Router.md#eventmap)
+[Router](Router).[eventMap](Router#eventmap)
 
 #### Defined in
 
@@ -124,7 +124,7 @@ ___
 
 #### Inherited from
 
-[Router](Router.md).[ext](Router.md#ext)
+[Router](Router).[ext](Router#ext)
 
 #### Defined in
 
@@ -140,7 +140,7 @@ The `HTMLElement` to push the current page title as class (default is `document.
 
 #### Inherited from
 
-[Router](Router.md).[fallbackSite](Router.md#fallbacksite)
+[Router](Router).[fallbackSite](Router#fallbacksite)
 
 #### Defined in
 
@@ -150,13 +150,13 @@ ___
 
 ### frame
 
-• `Protected` `Readonly` **frame**: [`DomFrame`](DomFrame.md)
+• `Protected` `Readonly` **frame**: [`DomFrame`](DomFrame)
 
 The sub-page Frame.
 
 #### Inherited from
 
-[Router](Router.md).[frame](Router.md#frame)
+[Router](Router).[frame](Router#frame)
 
 #### Defined in
 
@@ -172,7 +172,7 @@ Set this to `true` if you want the home page to be displayed as website root, `f
 
 #### Inherited from
 
-[Router](Router.md).[homeAsEmpty](Router.md#homeasempty)
+[Router](Router).[homeAsEmpty](Router#homeasempty)
 
 #### Defined in
 
@@ -188,7 +188,7 @@ Home page (default is `"home"`).
 
 #### Inherited from
 
-[Router](Router.md).[homeSite](Router.md#homesite)
+[Router](Router).[homeSite](Router#homesite)
 
 #### Defined in
 
@@ -198,7 +198,7 @@ ___
 
 ### lang
 
-• `Protected` `Optional` **lang**: [`language`](../modules.md#language)
+• `Protected` `Optional` **lang**: [`language`](../modules#language)
 
 Current applied language
 
@@ -210,7 +210,7 @@ ___
 
 ### languages
 
-• `Protected` **languages**: `Set`<[`language`](../modules.md#language)\>
+• `Protected` **languages**: `Set`<[`language`](../modules#language)\>
 
 `Array` of the supported languages, first is default
 
@@ -228,7 +228,7 @@ Currently loaded path on the Frame.
 
 #### Inherited from
 
-[Router](Router.md).[lastLocation](Router.md#lastlocation)
+[Router](Router).[lastLocation](Router#lastlocation)
 
 #### Defined in
 
@@ -258,7 +258,7 @@ If the title of the tab should be updated with the subpage, put a function in he
 
 #### Inherited from
 
-[Router](Router.md).[setWindowTitle](Router.md#setwindowtitle)
+[Router](Router).[setWindowTitle](Router#setwindowtitle)
 
 #### Defined in
 
@@ -274,7 +274,7 @@ the HTMLElement to push the current page title as class (default is document.bod
 
 #### Inherited from
 
-[Router](Router.md).[siteNameClassPushElement](Router.md#sitenameclasspushelement)
+[Router](Router).[siteNameClassPushElement](Router#sitenameclasspushelement)
 
 #### Defined in
 
@@ -297,7 +297,7 @@ the HTMLElement to push the current page title as class (default is document.bod
 | Name | Type |
 | :------ | :------ |
 | `type` | `K` |
-| `listener` | (`ev`: [`RouterEventMap`](../interfaces/RouterEventMap.md)[`K`]) => `any` |
+| `listener` | (`ev`: [`RouterEventMap`](../interfaces/RouterEventMap)[`K`]) => `any` |
 | `options?` | `AddEventListenerOptions` |
 
 #### Returns
@@ -306,7 +306,7 @@ the HTMLElement to push the current page title as class (default is document.bod
 
 #### Inherited from
 
-[Router](Router.md).[addEventListener](Router.md#addeventlistener)
+[Router](Router).[addEventListener](Router#addeventlistener)
 
 #### Defined in
 
@@ -326,7 +326,7 @@ Gets the name of the page that should be displayed now
 
 #### Overrides
 
-[Router](Router.md).[getCurrentSubPageName](Router.md#getcurrentsubpagename)
+[Router](Router).[getCurrentSubPageName](Router#getcurrentsubpagename)
 
 #### Defined in
 
@@ -336,13 +336,13 @@ ___
 
 ### getLang
 
-▸ **getLang**(): [`language`](../modules.md#language)
+▸ **getLang**(): [`language`](../modules#language)
 
 Find language to use
 
 #### Returns
 
-[`language`](../modules.md#language)
+[`language`](../modules#language)
 
 #### Defined in
 
@@ -362,7 +362,7 @@ the current subPage name
 
 #### Inherited from
 
-[Router](Router.md).[getPage](Router.md#getpage)
+[Router](Router).[getPage](Router#getpage)
 
 #### Defined in
 
@@ -386,7 +386,7 @@ ___
 
 #### Inherited from
 
-[Router](Router.md).[onPopState](Router.md#onpopstate)
+[Router](Router).[onPopState](Router#onpopstate)
 
 #### Defined in
 
@@ -412,7 +412,7 @@ ___
 
 #### Overrides
 
-[Router](Router.md).[pageTitleToHref](Router.md#pagetitletohref)
+[Router](Router).[pageTitleToHref](Router#pagetitletohref)
 
 #### Defined in
 
@@ -440,7 +440,7 @@ Default subpage location: /content/{language}/*.html
 
 #### Overrides
 
-[Router](Router.md).[pageTitleToStoreLocation](Router.md#pagetitletostorelocation)
+[Router](Router).[pageTitleToStoreLocation](Router#pagetitletostorelocation)
 
 #### Defined in
 
@@ -460,7 +460,7 @@ Preload all subpages in cache if Router.saveData returns `false`
 
 #### Inherited from
 
-[Router](Router.md).[preloadSubpages](Router.md#preloadsubpages)
+[Router](Router).[preloadSubpages](Router#preloadsubpages)
 
 #### Defined in
 
@@ -486,7 +486,7 @@ Push a new location to the url without reloading the page.
 
 #### Inherited from
 
-[Router](Router.md).[pushState](Router.md#pushstate)
+[Router](Router).[pushState](Router#pushstate)
 
 #### Defined in
 
@@ -509,7 +509,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `type` | `K` |
-| `listener` | (`ev`: [`RouterEventMap`](../interfaces/RouterEventMap.md)[`K`]) => `any` |
+| `listener` | (`ev`: [`RouterEventMap`](../interfaces/RouterEventMap)[`K`]) => `any` |
 | `options?` | `AddEventListenerOptions` |
 
 #### Returns
@@ -518,7 +518,7 @@ ___
 
 #### Inherited from
 
-[Router](Router.md).[removeEventListener](Router.md#removeeventlistener)
+[Router](Router).[removeEventListener](Router#removeeventlistener)
 
 #### Defined in
 
@@ -544,7 +544,7 @@ Replace the location url without reloading the page.
 
 #### Inherited from
 
-[Router](Router.md).[replaceState](Router.md#replacestate)
+[Router](Router).[replaceState](Router#replacestate)
 
 #### Defined in
 
@@ -571,7 +571,7 @@ Injects the content of a given sub-page into the sub-page Frame.
 
 #### Inherited from
 
-[Router](Router.md).[setPage](Router.md#setpage)
+[Router](Router).[setPage](Router#setpage)
 
 #### Defined in
 
@@ -581,17 +581,17 @@ ___
 
 ### updateDocLang
 
-▸ `Protected` **updateDocLang**(`lang`): [`language`](../modules.md#language)
+▸ `Protected` **updateDocLang**(`lang`): [`language`](../modules#language)
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `lang` | [`language`](../modules.md#language) |
+| `lang` | [`language`](../modules#language) |
 
 #### Returns
 
-[`language`](../modules.md#language)
+[`language`](../modules#language)
 
 #### Defined in
 
@@ -611,7 +611,7 @@ Check wether or not to run the router in low data mode
 
 #### Inherited from
 
-[Router](Router.md).[saveData](Router.md#savedata)
+[Router](Router).[saveData](Router#savedata)
 
 #### Defined in
 

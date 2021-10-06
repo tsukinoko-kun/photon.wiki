@@ -1,4 +1,4 @@
-[@frank-mayer/photon](../README.md) / [Exports](../modules.md) / RouterOptions
+[@frank-mayer/photon](../README) / [Exports](../modules) / RouterOptions
 
 # Interface: RouterOptions
 
@@ -8,23 +8,23 @@ Options for the [`Router`](https://github.com/Frank-Mayer/photon/wiki/Router) co
 
 - **`RouterOptions`**
 
-  ↳ [`MultiLanguageRouterOptions`](MultiLanguageRouterOptions.md)
+  ↳ [`MultiLanguageRouterOptions`](MultiLanguageRouterOptions)
 
 ## Table of contents
 
 ### Properties
 
-- [ext](RouterOptions.md#ext)
-- [fallbackSite](RouterOptions.md#fallbacksite)
-- [frame](RouterOptions.md#frame)
-- [homeAsEmpty](RouterOptions.md#homeasempty)
-- [homeSite](RouterOptions.md#homesite)
-- [siteNameClassPushElement](RouterOptions.md#sitenameclasspushelement)
-- [sitemap](RouterOptions.md#sitemap)
+- [ext](RouterOptions#ext)
+- [fallbackSite](RouterOptions#fallbacksite)
+- [frame](RouterOptions#frame)
+- [homeAsEmpty](RouterOptions#homeasempty)
+- [homeSite](RouterOptions#homesite)
+- [siteNameClassPushElement](RouterOptions#sitenameclasspushelement)
+- [sitemap](RouterOptions#sitemap)
 
 ### Methods
 
-- [setWindowTitle](RouterOptions.md#setwindowtitle)
+- [setWindowTitle](RouterOptions#setwindowtitle)
 
 ## Properties
 
@@ -54,7 +54,7 @@ ___
 
 ### frame
 
-• **frame**: [`DomFrame`](../classes/DomFrame.md)
+• **frame**: [`DomFrame`](../classes/DomFrame)
 
 `photon.DomFrame` to inject the page.
 

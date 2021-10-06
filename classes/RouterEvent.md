@@ -1,4 +1,4 @@
-[@frank-mayer/photon](../README.md) / [Exports](../modules.md) / RouterEvent
+[@frank-mayer/photon](../README) / [Exports](../modules) / RouterEvent
 
 # Class: RouterEvent<V\>
 
@@ -12,36 +12,36 @@
 
 ### Constructors
 
-- [constructor](RouterEvent.md#constructor)
+- [constructor](RouterEvent#constructor)
 
 ### Properties
 
-- [AT_TARGET](RouterEvent.md#at_target)
-- [BUBBLING_PHASE](RouterEvent.md#bubbling_phase)
-- [CAPTURING_PHASE](RouterEvent.md#capturing_phase)
-- [NONE](RouterEvent.md#none)
-- [_defaultPrevented](RouterEvent.md#_defaultprevented)
-- [cancelable](RouterEvent.md#cancelable)
-- [composed](RouterEvent.md#composed)
-- [currentTarget](RouterEvent.md#currenttarget)
-- [eventPhase](RouterEvent.md#eventphase)
-- [isTrusted](RouterEvent.md#istrusted)
-- [originalEvent](RouterEvent.md#originalevent)
-- [target](RouterEvent.md#target)
-- [timeStamp](RouterEvent.md#timestamp)
-- [type](RouterEvent.md#type)
-- [value](RouterEvent.md#value)
+- [AT_TARGET](RouterEvent#at_target)
+- [BUBBLING_PHASE](RouterEvent#bubbling_phase)
+- [CAPTURING_PHASE](RouterEvent#capturing_phase)
+- [NONE](RouterEvent#none)
+- [_defaultPrevented](RouterEvent#_defaultprevented)
+- [cancelable](RouterEvent#cancelable)
+- [composed](RouterEvent#composed)
+- [currentTarget](RouterEvent#currenttarget)
+- [eventPhase](RouterEvent#eventphase)
+- [isTrusted](RouterEvent#istrusted)
+- [originalEvent](RouterEvent#originalevent)
+- [target](RouterEvent#target)
+- [timeStamp](RouterEvent#timestamp)
+- [type](RouterEvent#type)
+- [value](RouterEvent#value)
 
 ### Accessors
 
-- [defaultPrevented](RouterEvent.md#defaultprevented)
+- [defaultPrevented](RouterEvent#defaultprevented)
 
 ### Methods
 
-- [composedPath](RouterEvent.md#composedpath)
-- [preventDefault](RouterEvent.md#preventdefault)
-- [stopImmediatePropagation](RouterEvent.md#stopimmediatepropagation)
-- [stopPropagation](RouterEvent.md#stoppropagation)
+- [composedPath](RouterEvent#composedpath)
+- [preventDefault](RouterEvent#preventdefault)
+- [stopImmediatePropagation](RouterEvent#stopimmediatepropagation)
+- [stopPropagation](RouterEvent#stoppropagation)
 
 ## Constructors
 
@@ -59,7 +59,7 @@
 
 | Name | Type |
 | :------ | :------ |
-| `router` | [`Router`](Router.md) |
+| `router` | [`Router`](Router) |
 | `cancelable` | `boolean` |
 | `isTrusted` | `boolean` |
 | `type` | ``"injected"`` |
@@ -74,7 +74,7 @@
 
 ### AT\_TARGET
 
-• `Readonly` **AT\_TARGET**: [`atTarget`](../enums/RouterEventPhase.md#attarget)
+• `Readonly` **AT\_TARGET**: [`atTarget`](../enums/RouterEventPhase#attarget)
 
 #### Defined in
 
@@ -84,7 +84,7 @@ ___
 
 ### BUBBLING\_PHASE
 
-• `Readonly` **BUBBLING\_PHASE**: [`bubblingPhase`](../enums/RouterEventPhase.md#bubblingphase)
+• `Readonly` **BUBBLING\_PHASE**: [`bubblingPhase`](../enums/RouterEventPhase#bubblingphase)
 
 #### Defined in
 
@@ -94,7 +94,7 @@ ___
 
 ### CAPTURING\_PHASE
 
-• `Readonly` **CAPTURING\_PHASE**: [`capturingPhase`](../enums/RouterEventPhase.md#capturingphase)
+• `Readonly` **CAPTURING\_PHASE**: [`capturingPhase`](../enums/RouterEventPhase#capturingphase)
 
 #### Defined in
 
@@ -104,7 +104,7 @@ ___
 
 ### NONE
 
-• `Readonly` **NONE**: [`none`](../enums/RouterEventPhase.md#none)
+• `Readonly` **NONE**: [`none`](../enums/RouterEventPhase#none)
 
 #### Defined in
 
@@ -150,7 +150,7 @@ ___
 
 ### currentTarget
 
-• `Readonly` **currentTarget**: [`Router`](Router.md)
+• `Readonly` **currentTarget**: [`Router`](Router)
 
 Returns the object whose event listener's callback is currently being invoked.
 
@@ -196,7 +196,7 @@ ___
 
 ### target
 
-• `Readonly` **target**: [`Router`](Router.md)
+• `Readonly` **target**: [`Router`](Router)
 
 Returns the object to which event is dispatched (its target).
 

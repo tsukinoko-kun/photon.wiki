@@ -1,4 +1,4 @@
-[@frank-mayer/photon](../README.md) / [Exports](../modules.md) / Router
+[@frank-mayer/photon](../README) / [Exports](../modules) / Router
 
 # Class: Router
 
@@ -41,43 +41,43 @@ You can specify the trigger of a routing anchor tag using the `trigger` attribut
 
 - **`Router`**
 
-  ↳ [`MultiLanguageRouter`](MultiLanguageRouter.md)
+  ↳ [`MultiLanguageRouter`](MultiLanguageRouter)
 
 ## Table of contents
 
 ### Constructors
 
-- [constructor](Router.md#constructor)
+- [constructor](Router#constructor)
 
 ### Properties
 
-- [eventMap](Router.md#eventmap)
-- [ext](Router.md#ext)
-- [fallbackSite](Router.md#fallbacksite)
-- [frame](Router.md#frame)
-- [homeAsEmpty](Router.md#homeasempty)
-- [homeSite](Router.md#homesite)
-- [lastLocation](Router.md#lastlocation)
-- [setWindowTitle](Router.md#setwindowtitle)
-- [siteNameClassPushElement](Router.md#sitenameclasspushelement)
-- [sitemap](Router.md#sitemap)
+- [eventMap](Router#eventmap)
+- [ext](Router#ext)
+- [fallbackSite](Router#fallbacksite)
+- [frame](Router#frame)
+- [homeAsEmpty](Router#homeasempty)
+- [homeSite](Router#homesite)
+- [lastLocation](Router#lastlocation)
+- [setWindowTitle](Router#setwindowtitle)
+- [siteNameClassPushElement](Router#sitenameclasspushelement)
+- [sitemap](Router#sitemap)
 
 ### Methods
 
-- [addEventListener](Router.md#addeventlistener)
-- [getCurrentSubPageName](Router.md#getcurrentsubpagename)
-- [getPage](Router.md#getpage)
-- [linkAnchorsToRouter](Router.md#linkanchorstorouter)
-- [onPopState](Router.md#onpopstate)
-- [pageTitleToHref](Router.md#pagetitletohref)
-- [pageTitleToStoreLocation](Router.md#pagetitletostorelocation)
-- [preloadSubpages](Router.md#preloadsubpages)
-- [pushState](Router.md#pushstate)
-- [removeEventListener](Router.md#removeeventlistener)
-- [replaceState](Router.md#replacestate)
-- [setPage](Router.md#setpage)
-- [triggerEvent](Router.md#triggerevent)
-- [saveData](Router.md#savedata)
+- [addEventListener](Router#addeventlistener)
+- [getCurrentSubPageName](Router#getcurrentsubpagename)
+- [getPage](Router#getpage)
+- [linkAnchorsToRouter](Router#linkanchorstorouter)
+- [onPopState](Router#onpopstate)
+- [pageTitleToHref](Router#pagetitletohref)
+- [pageTitleToStoreLocation](Router#pagetitletostorelocation)
+- [preloadSubpages](Router#preloadsubpages)
+- [pushState](Router#pushstate)
+- [removeEventListener](Router#removeeventlistener)
+- [replaceState](Router#replacestate)
+- [setPage](Router#setpage)
+- [triggerEvent](Router#triggerevent)
+- [saveData](Router#savedata)
 
 ## Constructors
 
@@ -89,8 +89,8 @@ You can specify the trigger of a routing anchor tag using the `trigger` attribut
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `options` | [`RouterOptions`](../interfaces/RouterOptions.md) | Router options |
-| `additionalOptions` | [`AdditionalOptions`](../modules.md#additionaloptions) | - |
+| `options` | [`RouterOptions`](../interfaces/RouterOptions) | Router options |
+| `additionalOptions` | [`AdditionalOptions`](../modules#additionaloptions) | - |
 
 #### Defined in
 
@@ -100,7 +100,7 @@ You can specify the trigger of a routing anchor tag using the `trigger` attribut
 
 ### eventMap
 
-• `Protected` `Readonly` **eventMap**: `Map`<``"injected"``, [(`ev`: [`RouterEvent`](RouterEvent.md)<`string`\>) => `any`, AddEventListenerOptions?][]\>
+• `Protected` `Readonly` **eventMap**: `Map`<``"injected"``, [(`ev`: [`RouterEvent`](RouterEvent)<`string`\>) => `any`, AddEventListenerOptions?][]\>
 
 #### Defined in
 
@@ -132,7 +132,7 @@ ___
 
 ### frame
 
-• `Protected` `Readonly` **frame**: [`DomFrame`](DomFrame.md)
+• `Protected` `Readonly` **frame**: [`DomFrame`](DomFrame)
 
 The sub-page Frame.
 
@@ -243,7 +243,7 @@ Set of all available subpages
 | Name | Type |
 | :------ | :------ |
 | `type` | `K` |
-| `listener` | (`ev`: [`RouterEventMap`](../interfaces/RouterEventMap.md)[`K`]) => `any` |
+| `listener` | (`ev`: [`RouterEventMap`](../interfaces/RouterEventMap)[`K`]) => `any` |
 | `options?` | `AddEventListenerOptions` |
 
 #### Returns
@@ -429,7 +429,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `type` | `K` |
-| `listener` | (`ev`: [`RouterEventMap`](../interfaces/RouterEventMap.md)[`K`]) => `any` |
+| `listener` | (`ev`: [`RouterEventMap`](../interfaces/RouterEventMap)[`K`]) => `any` |
 | `options?` | `AddEventListenerOptions` |
 
 #### Returns

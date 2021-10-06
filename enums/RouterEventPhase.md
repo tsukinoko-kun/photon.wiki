@@ -1,4 +1,4 @@
-[@frank-mayer/photon](../README.md) / [Exports](../modules.md) / RouterEventPhase
+[@frank-mayer/photon](../README) / [Exports](../modules) / RouterEventPhase
 
 # Enumeration: RouterEventPhase
 
@@ -6,10 +6,10 @@
 
 ### Enumeration members
 
-- [atTarget](RouterEventPhase.md#attarget)
-- [bubblingPhase](RouterEventPhase.md#bubblingphase)
-- [capturingPhase](RouterEventPhase.md#capturingphase)
-- [none](RouterEventPhase.md#none)
+- [atTarget](RouterEventPhase#attarget)
+- [bubblingPhase](RouterEventPhase#bubblingphase)
+- [capturingPhase](RouterEventPhase#capturingphase)
+- [none](RouterEventPhase#none)
 
 ## Enumeration members
 

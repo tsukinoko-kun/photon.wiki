@@ -1,4 +1,4 @@
-[@frank-mayer/photon](../README.md) / [Exports](../modules.md) / RouterEventMap
+[@frank-mayer/photon](../README) / [Exports](../modules) / RouterEventMap
 
 # Interface: RouterEventMap
 
@@ -6,13 +6,13 @@
 
 ### Properties
 
-- [injected](RouterEventMap.md#injected)
+- [injected](RouterEventMap#injected)
 
 ## Properties
 
 ### injected
 
-• **injected**: [`RouterEvent`](../classes/RouterEvent.md)<`string`\>
+• **injected**: [`RouterEvent`](../classes/RouterEvent)<`string`\>
 
 #### Defined in
 

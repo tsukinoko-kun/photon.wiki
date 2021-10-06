@@ -1,4 +1,4 @@
-[@frank-mayer/photon](README.md) / Exports
+[@frank-mayer/photon](README) / Exports
 
 # @frank-mayer/photon
 
@@ -6,33 +6,33 @@
 
 ### Enumerations
 
-- [RouterEventPhase](enums/RouterEventPhase.md)
+- [RouterEventPhase](enums/RouterEventPhase)
 
 ### Classes
 
-- [DomFrame](classes/DomFrame.md)
-- [MultiLanguageRouter](classes/MultiLanguageRouter.md)
-- [Router](classes/Router.md)
-- [RouterEvent](classes/RouterEvent.md)
+- [DomFrame](classes/DomFrame)
+- [MultiLanguageRouter](classes/MultiLanguageRouter)
+- [Router](classes/Router)
+- [RouterEvent](classes/RouterEvent)
 
 ### Interfaces
 
-- [MultiLanguageRouterOptions](interfaces/MultiLanguageRouterOptions.md)
-- [RouterEventMap](interfaces/RouterEventMap.md)
-- [RouterOptions](interfaces/RouterOptions.md)
+- [MultiLanguageRouterOptions](interfaces/MultiLanguageRouterOptions)
+- [RouterEventMap](interfaces/RouterEventMap)
+- [RouterOptions](interfaces/RouterOptions)
 
 ### Type aliases
 
-- [AdditionalOptions](modules.md#additionaloptions)
-- [language](modules.md#language)
+- [AdditionalOptions](modules#additionaloptions)
+- [language](modules#language)
 
 ### Functions
 
-- [delay](modules.md#delay)
-- [doOnce](modules.md#doonce)
-- [hash](modules.md#hash)
-- [hashAsync](modules.md#hashasync)
-- [retriggerableDelay](modules.md#retriggerabledelay)
+- [delay](modules#delay)
+- [doOnce](modules#doonce)
+- [hash](modules#hash)
+- [hashAsync](modules#hashasync)
+- [retriggerableDelay](modules#retriggerabledelay)
 
 ## Type aliases
 

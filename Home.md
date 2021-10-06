@@ -1,4 +1,4 @@
-@frank-mayer/photon / [Exports](modules.md)
+@frank-mayer/photon / [Exports](modules)
 
 # Photon <img src="https://raw.githubusercontent.com/Frank-Mayer/photon/main/icon.svg" height="42" />
 

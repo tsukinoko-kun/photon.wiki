@@ -1,4 +1,4 @@
-[@frank-mayer/photon](../README.md) / [Exports](../modules.md) / MultiLanguageRouterOptions
+[@frank-mayer/photon](../README) / [Exports](../modules) / MultiLanguageRouterOptions
 
 # Interface: MultiLanguageRouterOptions
 
@@ -6,7 +6,7 @@ Options for the `MultiLanguageRouter` constructor
 
 ## Hierarchy
 
-- [`RouterOptions`](RouterOptions.md)
+- [`RouterOptions`](RouterOptions)
 
   ↳ **`MultiLanguageRouterOptions`**
 
@@ -14,25 +14,25 @@ Options for the `MultiLanguageRouter` constructor
 
 ### Properties
 
-- [defaultLanguage](MultiLanguageRouterOptions.md#defaultlanguage)
-- [ext](MultiLanguageRouterOptions.md#ext)
-- [fallbackSite](MultiLanguageRouterOptions.md#fallbacksite)
-- [frame](MultiLanguageRouterOptions.md#frame)
-- [homeAsEmpty](MultiLanguageRouterOptions.md#homeasempty)
-- [homeSite](MultiLanguageRouterOptions.md#homesite)
-- [languages](MultiLanguageRouterOptions.md#languages)
-- [siteNameClassPushElement](MultiLanguageRouterOptions.md#sitenameclasspushelement)
-- [sitemap](MultiLanguageRouterOptions.md#sitemap)
+- [defaultLanguage](MultiLanguageRouterOptions#defaultlanguage)
+- [ext](MultiLanguageRouterOptions#ext)
+- [fallbackSite](MultiLanguageRouterOptions#fallbacksite)
+- [frame](MultiLanguageRouterOptions#frame)
+- [homeAsEmpty](MultiLanguageRouterOptions#homeasempty)
+- [homeSite](MultiLanguageRouterOptions#homesite)
+- [languages](MultiLanguageRouterOptions#languages)
+- [siteNameClassPushElement](MultiLanguageRouterOptions#sitenameclasspushelement)
+- [sitemap](MultiLanguageRouterOptions#sitemap)
 
 ### Methods
 
-- [setWindowTitle](MultiLanguageRouterOptions.md#setwindowtitle)
+- [setWindowTitle](MultiLanguageRouterOptions#setwindowtitle)
 
 ## Properties
 
 ### defaultLanguage
 
-• **defaultLanguage**: [`language`](../modules.md#language)
+• **defaultLanguage**: [`language`](../modules#language)
 
 Fallback language if auto detection failed
 
@@ -50,7 +50,7 @@ File extension, default is html
 
 #### Inherited from
 
-[RouterOptions](RouterOptions.md).[ext](RouterOptions.md#ext)
+[RouterOptions](RouterOptions).[ext](RouterOptions#ext)
 
 #### Defined in
 
@@ -66,7 +66,7 @@ ___
 
 #### Inherited from
 
-[RouterOptions](RouterOptions.md).[fallbackSite](RouterOptions.md#fallbacksite)
+[RouterOptions](RouterOptions).[fallbackSite](RouterOptions#fallbacksite)
 
 #### Defined in
 
@@ -76,13 +76,13 @@ ___
 
 ### frame
 
-• **frame**: [`DomFrame`](../classes/DomFrame.md)
+• **frame**: [`DomFrame`](../classes/DomFrame)
 
 `photon.DomFrame` to inject the page.
 
 #### Inherited from
 
-[RouterOptions](RouterOptions.md).[frame](RouterOptions.md#frame)
+[RouterOptions](RouterOptions).[frame](RouterOptions#frame)
 
 #### Defined in
 
@@ -98,7 +98,7 @@ Set this to `true` if you want the home page to be displayed as website root, `f
 
 #### Inherited from
 
-[RouterOptions](RouterOptions.md).[homeAsEmpty](RouterOptions.md#homeasempty)
+[RouterOptions](RouterOptions).[homeAsEmpty](RouterOptions#homeasempty)
 
 #### Defined in
 
@@ -114,7 +114,7 @@ Home page (default is `"home"`).
 
 #### Inherited from
 
-[RouterOptions](RouterOptions.md).[homeSite](RouterOptions.md#homesite)
+[RouterOptions](RouterOptions).[homeSite](RouterOptions#homesite)
 
 #### Defined in
 
@@ -124,7 +124,7 @@ ___
 
 ### languages
 
-• **languages**: `Set`<[`language`](../modules.md#language)\>
+• **languages**: `Set`<[`language`](../modules#language)\>
 
 `Set` of the supported languages
 
@@ -142,7 +142,7 @@ The `HTMLElement` to push the current page title as class (default is `document.
 
 #### Inherited from
 
-[RouterOptions](RouterOptions.md).[siteNameClassPushElement](RouterOptions.md#sitenameclasspushelement)
+[RouterOptions](RouterOptions).[siteNameClassPushElement](RouterOptions#sitenameclasspushelement)
 
 #### Defined in
 
@@ -158,7 +158,7 @@ Set of all available subpages
 
 #### Inherited from
 
-[RouterOptions](RouterOptions.md).[sitemap](RouterOptions.md#sitemap)
+[RouterOptions](RouterOptions).[sitemap](RouterOptions#sitemap)
 
 #### Defined in
 
@@ -184,7 +184,7 @@ If the title of the tab should be updated with the subpage, put a function in he
 
 #### Inherited from
 
-[RouterOptions](RouterOptions.md).[setWindowTitle](RouterOptions.md#setwindowtitle)
+[RouterOptions](RouterOptions).[setWindowTitle](RouterOptions#setwindowtitle)
 
 #### Defined in
 

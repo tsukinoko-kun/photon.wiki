@@ -1,4 +1,4 @@
-[@frank-mayer/photon](../README.md) / [Exports](../modules.md) / DomFrame
+[@frank-mayer/photon](../README) / [Exports](../modules) / DomFrame
 
 # Class: DomFrame
 
@@ -8,31 +8,31 @@ Inject code from another html-file into an existing HTMLElement.
 
 ### Constructors
 
-- [constructor](DomFrame.md#constructor)
+- [constructor](DomFrame#constructor)
 
 ### Properties
 
-- [basePath](DomFrame.md#basepath)
-- [current](DomFrame.md#current)
-- [element](DomFrame.md#element)
-- [requestOptions](DomFrame.md#requestoptions)
+- [basePath](DomFrame#basepath)
+- [current](DomFrame#current)
+- [element](DomFrame#element)
+- [requestOptions](DomFrame#requestoptions)
 
 ### Methods
 
-- [addEventListener](DomFrame.md#addeventlistener)
-- [animate](DomFrame.md#animate)
-- [clear](DomFrame.md#clear)
-- [getAnimations](DomFrame.md#getanimations)
-- [getBoundingClientRect](DomFrame.md#getboundingclientrect)
-- [getClassList](DomFrame.md#getclasslist)
-- [getClientRects](DomFrame.md#getclientrects)
-- [getHtmlRef](DomFrame.md#gethtmlref)
-- [getRequestOptions](DomFrame.md#getrequestoptions)
-- [getStyle](DomFrame.md#getstyle)
-- [inject](DomFrame.md#inject)
-- [overwrite](DomFrame.md#overwrite)
-- [scrollIntoView](DomFrame.md#scrollintoview)
-- [setRequestOptions](DomFrame.md#setrequestoptions)
+- [addEventListener](DomFrame#addeventlistener)
+- [animate](DomFrame#animate)
+- [clear](DomFrame#clear)
+- [getAnimations](DomFrame#getanimations)
+- [getBoundingClientRect](DomFrame#getboundingclientrect)
+- [getClassList](DomFrame#getclasslist)
+- [getClientRects](DomFrame#getclientrects)
+- [getHtmlRef](DomFrame#gethtmlref)
+- [getRequestOptions](DomFrame#getrequestoptions)
+- [getStyle](DomFrame#getstyle)
+- [inject](DomFrame#inject)
+- [overwrite](DomFrame#overwrite)
+- [scrollIntoView](DomFrame#scrollintoview)
+- [setRequestOptions](DomFrame#setrequestoptions)
 
 ## Constructors
 
