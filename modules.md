@@ -10,6 +10,7 @@
 
 ### Classes
 
+- [Components](classes/Components)
 - [DomFrame](classes/DomFrame)
 - [MultiLanguageRouter](classes/MultiLanguageRouter)
 - [Router](classes/Router)
@@ -30,6 +31,7 @@
 
 - [delay](modules#delay)
 - [doOnce](modules#doonce)
+- [doOnceSync](modules#dooncesync)
 - [hash](modules#hash)
 - [hashAsync](modules#hashasync)
 - [retriggerableDelay](modules#retriggerabledelay)
@@ -46,7 +48,7 @@
 
 #### Defined in
 
-[DOM/Router.ts:6](https://github.com/Frank-Mayer/photon/blob/1902770/DOM/Router.ts#L6)
+[DOM/Router.ts:6](https://github.com/Frank-Mayer/photon/blob/b46be6d/DOM/Router.ts#L6)
 
 ___
 
@@ -58,7 +60,7 @@ ___
 
 #### Defined in
 
-[DOM/MultiLanguageRouter.ts:6](https://github.com/Frank-Mayer/photon/blob/1902770/DOM/MultiLanguageRouter.ts#L6)
+[DOM/MultiLanguageRouter.ts:6](https://github.com/Frank-Mayer/photon/blob/b46be6d/DOM/MultiLanguageRouter.ts#L6)
 
 ## Functions
 
@@ -80,13 +82,13 @@ ___
 
 #### Defined in
 
-[Timing.ts:6](https://github.com/Frank-Mayer/photon/blob/1902770/Timing.ts#L6)
+Timing/Delay.ts:6
 
 ___
 
 ### doOnce
 
-▸ **doOnce**<`T`\>(`callback`, `err?`): `Promise`<`T`\>
+▸ **doOnce**<`T`\>(`callback`): `Promise`<`T`\>
 
 The doOnce function executes a callback only one time
 
@@ -103,7 +105,6 @@ The doOnce function executes a callback only one time
 | Name | Type |
 | :------ | :------ |
 | `callback` | () => `T` |
-| `err?` | () => `any` |
 
 #### Returns
 
@@ -111,7 +112,89 @@ The doOnce function executes a callback only one time
 
 #### Defined in
 
-[Timing.ts:38](https://github.com/Frank-Mayer/photon/blob/1902770/Timing.ts#L38)
+Timing/DoOnce.ts:9
+
+▸ **doOnce**<`T`, `E`\>(`callback`, `err`): `Promise`<`T`\>
+
+The doOnce function executes a callback only one time. if the callback function has already been executed once, the error function is executed.
+
+**`async`**
+
+#### Type parameters
+
+| Name |
+| :------ |
+| `T` |
+| `E` |
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `callback` | () => `T` |
+| `err` | () => `E` |
+
+#### Returns
+
+`Promise`<`T`\>
+
+#### Defined in
+
+Timing/DoOnce.ts:14
+
+___
+
+### doOnceSync
+
+▸ **doOnceSync**<`T`\>(`callback`): `T` \| ``null``
+
+The doOnce function executes a callback only one time
+
+#### Type parameters
+
+| Name |
+| :------ |
+| `T` |
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `callback` | () => `T` |
+
+#### Returns
+
+`T` \| ``null``
+
+#### Defined in
+
+Timing/DoOnce.ts:32
+
+▸ **doOnceSync**<`T`, `E`\>(`callback`, `err`): `T` \| `E`
+
+The doOnce function executes a callback only one time. if the callback function has already been executed once, the error function is executed.
+
+#### Type parameters
+
+| Name |
+| :------ |
+| `T` |
+| `E` |
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `callback` | () => `T` |
+| `err` | () => `E` |
+
+#### Returns
+
+`T` \| `E`
+
+#### Defined in
+
+Timing/DoOnce.ts:36
 
 ___
 
@@ -134,7 +217,7 @@ Simple 32 bit hash.
 
 #### Defined in
 
-[Math/hash.ts:5](https://github.com/Frank-Mayer/photon/blob/1902770/Math/hash.ts#L5)
+[Math/hash.ts:5](https://github.com/Frank-Mayer/photon/blob/b46be6d/Math/hash.ts#L5)
 
 ___
 
@@ -156,7 +239,7 @@ SHA-1 160 bit hash.
 
 #### Defined in
 
-[Math/hash.ts:31](https://github.com/Frank-Mayer/photon/blob/1902770/Math/hash.ts#L31)
+[Math/hash.ts:31](https://github.com/Frank-Mayer/photon/blob/b46be6d/Math/hash.ts#L31)
 
 ___
 
@@ -181,4 +264,4 @@ Sets a timer that will get reset on the next call
 
 #### Defined in
 
-[Timing.ts:16](https://github.com/Frank-Mayer/photon/blob/1902770/Timing.ts#L16)
+Timing/Delay.ts:16
