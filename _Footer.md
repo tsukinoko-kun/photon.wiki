@@ -1,1 +1,1 @@
-This documentation was automatically generated on Thu, 04 Nov 2021 14:45:30 GMT for Version `0.6.3`
+This documentation was automatically generated on Sun, 02 Jan 2022 00:16:47 GMT for Version `1.0.0`

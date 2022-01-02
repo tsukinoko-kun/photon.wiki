@@ -1,12 +1,12 @@
-[@frank-mayer/photon](../README) / [Exports](../modules) / RouterEvent
+[@frank-mayer/photon](./README) / [Exports](./modules) / RouterEvent
 
 # Class: RouterEvent<V\>
 
 ## Type parameters
 
-| Name |
-| :------ |
-| `V` |
+| Name | Type |
+| :------ | :------ |
+| `V` | extends `any``undefined` |
 
 ## Table of contents
 
@@ -21,6 +21,7 @@
 - [CAPTURING_PHASE](RouterEvent#capturing_phase)
 - [NONE](RouterEvent#none)
 - [_defaultPrevented](RouterEvent#_defaultprevented)
+- [cancel](RouterEvent#cancel)
 - [cancelable](RouterEvent#cancelable)
 - [composed](RouterEvent#composed)
 - [currentTarget](RouterEvent#currenttarget)
@@ -47,13 +48,13 @@
 
 ### constructor
 
-• **new RouterEvent**<`V`\>(`router`, `cancelable`, `isTrusted`, `type`, `value`, `originalEvent?`)
+• **new RouterEvent**<`V`\>(`router`, `cancelable`, `isTrusted`, `type`, `value`, `originalEvent?`, `cancel?`)
 
 #### Type parameters
 
-| Name |
-| :------ |
-| `V` |
+| Name | Type |
+| :------ | :------ |
+| `V` | extends `unknown``undefined` |
 
 #### Parameters
 
@@ -62,53 +63,54 @@
 | `router` | [`Router`](Router) |
 | `cancelable` | `boolean` |
 | `isTrusted` | `boolean` |
-| `type` | ``"injected"`` |
+| `type` | keyof [`RouterEventMap`](./RouterEventMap) |
 | `value` | `V` |
 | `originalEvent?` | `Event` |
+| `cancel?` | `Function` |
 
 #### Defined in
 
-[DOM/Router.ts:458](https://github.com/Frank-Mayer/photon/blob/b46be6d/DOM/Router.ts#L458)
+[DOM/Router.ts:474](https://github.com/Frank-Mayer/photon/blob/5fbd3ca/DOM/Router.ts#L474)
 
 ## Properties
 
 ### AT\_TARGET
 
-• `Readonly` **AT\_TARGET**: [`atTarget`](../enums/RouterEventPhase#attarget)
+• `Readonly` **AT\_TARGET**: [`atTarget`](./RouterEventPhase#attarget)
 
 #### Defined in
 
-[DOM/Router.ts:559](https://github.com/Frank-Mayer/photon/blob/b46be6d/DOM/Router.ts#L559)
+[DOM/Router.ts:597](https://github.com/Frank-Mayer/photon/blob/5fbd3ca/DOM/Router.ts#L597)
 
 ___
 
 ### BUBBLING\_PHASE
 
-• `Readonly` **BUBBLING\_PHASE**: [`bubblingPhase`](../enums/RouterEventPhase#bubblingphase)
+• `Readonly` **BUBBLING\_PHASE**: [`bubblingPhase`](./RouterEventPhase#bubblingphase)
 
 #### Defined in
 
-[DOM/Router.ts:560](https://github.com/Frank-Mayer/photon/blob/b46be6d/DOM/Router.ts#L560)
+[DOM/Router.ts:598](https://github.com/Frank-Mayer/photon/blob/5fbd3ca/DOM/Router.ts#L598)
 
 ___
 
 ### CAPTURING\_PHASE
 
-• `Readonly` **CAPTURING\_PHASE**: [`capturingPhase`](../enums/RouterEventPhase#capturingphase)
+• `Readonly` **CAPTURING\_PHASE**: [`capturingPhase`](./RouterEventPhase#capturingphase)
 
 #### Defined in
 
-[DOM/Router.ts:561](https://github.com/Frank-Mayer/photon/blob/b46be6d/DOM/Router.ts#L561)
+[DOM/Router.ts:599](https://github.com/Frank-Mayer/photon/blob/5fbd3ca/DOM/Router.ts#L599)
 
 ___
 
 ### NONE
 
-• `Readonly` **NONE**: [`none`](../enums/RouterEventPhase#none)
+• `Readonly` **NONE**: [`none`](./RouterEventPhase#none)
 
 #### Defined in
 
-[DOM/Router.ts:562](https://github.com/Frank-Mayer/photon/blob/b46be6d/DOM/Router.ts#L562)
+[DOM/Router.ts:600](https://github.com/Frank-Mayer/photon/blob/5fbd3ca/DOM/Router.ts#L600)
 
 ___
 
@@ -116,11 +118,19 @@ ___
 
 • `Private` **\_defaultPrevented**: `boolean` = `false`
 
-Returns true if preventDefault() was invoked successfully to indicate cancelation, and false otherwise.
+#### Defined in
+
+[DOM/Router.ts:515](https://github.com/Frank-Mayer/photon/blob/5fbd3ca/DOM/Router.ts#L515)
+
+___
+
+### cancel
+
+• **cancel**: `undefined` \| `Function`
 
 #### Defined in
 
-[DOM/Router.ts:499](https://github.com/Frank-Mayer/photon/blob/b46be6d/DOM/Router.ts#L499)
+[DOM/Router.ts:473](https://github.com/Frank-Mayer/photon/blob/5fbd3ca/DOM/Router.ts#L473)
 
 ___
 
@@ -132,7 +142,7 @@ Returns true or false depending on how event was initialized. Its return value d
 
 #### Defined in
 
-[DOM/Router.ts:485](https://github.com/Frank-Mayer/photon/blob/b46be6d/DOM/Router.ts#L485)
+[DOM/Router.ts:503](https://github.com/Frank-Mayer/photon/blob/5fbd3ca/DOM/Router.ts#L503)
 
 ___
 
@@ -144,7 +154,7 @@ Returns true or false depending on how event was initialized. True if event invo
 
 #### Defined in
 
-[DOM/Router.ts:490](https://github.com/Frank-Mayer/photon/blob/b46be6d/DOM/Router.ts#L490)
+[DOM/Router.ts:508](https://github.com/Frank-Mayer/photon/blob/5fbd3ca/DOM/Router.ts#L508)
 
 ___
 
@@ -156,7 +166,7 @@ Returns the object whose event listener's callback is currently being invoked.
 
 #### Defined in
 
-[DOM/Router.ts:494](https://github.com/Frank-Mayer/photon/blob/b46be6d/DOM/Router.ts#L494)
+[DOM/Router.ts:513](https://github.com/Frank-Mayer/photon/blob/5fbd3ca/DOM/Router.ts#L513)
 
 ___
 
@@ -168,7 +178,7 @@ Returns the event's phase, which is one of NONE, CAPTURING_PHASE, AT_TARGET, and
 
 #### Defined in
 
-[DOM/Router.ts:510](https://github.com/Frank-Mayer/photon/blob/b46be6d/DOM/Router.ts#L510)
+[DOM/Router.ts:531](https://github.com/Frank-Mayer/photon/blob/5fbd3ca/DOM/Router.ts#L531)
 
 ___
 
@@ -180,7 +190,7 @@ Returns true if event was dispatched by the user agent, and false otherwise.
 
 #### Defined in
 
-[DOM/Router.ts:514](https://github.com/Frank-Mayer/photon/blob/b46be6d/DOM/Router.ts#L514)
+[DOM/Router.ts:536](https://github.com/Frank-Mayer/photon/blob/5fbd3ca/DOM/Router.ts#L536)
 
 ___
 
@@ -190,7 +200,7 @@ ___
 
 #### Defined in
 
-[DOM/Router.ts:480](https://github.com/Frank-Mayer/photon/blob/b46be6d/DOM/Router.ts#L480)
+[DOM/Router.ts:498](https://github.com/Frank-Mayer/photon/blob/5fbd3ca/DOM/Router.ts#L498)
 
 ___
 
@@ -202,7 +212,7 @@ Returns the object to which event is dispatched (its target).
 
 #### Defined in
 
-[DOM/Router.ts:518](https://github.com/Frank-Mayer/photon/blob/b46be6d/DOM/Router.ts#L518)
+[DOM/Router.ts:541](https://github.com/Frank-Mayer/photon/blob/5fbd3ca/DOM/Router.ts#L541)
 
 ___
 
@@ -214,19 +224,19 @@ Returns the event's timestamp as the number of milliseconds measured relative to
 
 #### Defined in
 
-[DOM/Router.ts:522](https://github.com/Frank-Mayer/photon/blob/b46be6d/DOM/Router.ts#L522)
+[DOM/Router.ts:546](https://github.com/Frank-Mayer/photon/blob/5fbd3ca/DOM/Router.ts#L546)
 
 ___
 
 ### type
 
-• `Readonly` **type**: ``"injected"``
+• `Readonly` **type**: keyof [`RouterEventMap`](./RouterEventMap)
 
 Returns the type of event, e.g. "click", "hashchange", or "submit".
 
 #### Defined in
 
-[DOM/Router.ts:526](https://github.com/Frank-Mayer/photon/blob/b46be6d/DOM/Router.ts#L526)
+[DOM/Router.ts:551](https://github.com/Frank-Mayer/photon/blob/5fbd3ca/DOM/Router.ts#L551)
 
 ___
 
@@ -236,7 +246,7 @@ ___
 
 #### Defined in
 
-[DOM/Router.ts:478](https://github.com/Frank-Mayer/photon/blob/b46be6d/DOM/Router.ts#L478)
+[DOM/Router.ts:496](https://github.com/Frank-Mayer/photon/blob/5fbd3ca/DOM/Router.ts#L496)
 
 ## Accessors
 
@@ -244,15 +254,19 @@ ___
 
 • `get` **defaultPrevented**(): `boolean`
 
+Returns true if preventDefault() was invoked successfully to indicate cancelation, and false otherwise.
+
 #### Returns
 
 `boolean`
 
 #### Defined in
 
-[DOM/Router.ts:500](https://github.com/Frank-Mayer/photon/blob/b46be6d/DOM/Router.ts#L500)
+[DOM/Router.ts:520](https://github.com/Frank-Mayer/photon/blob/5fbd3ca/DOM/Router.ts#L520)
 
 • `set` **defaultPrevented**(`v`): `void`
+
+Returns true if preventDefault() was invoked successfully to indicate cancelation, and false otherwise.
 
 #### Parameters
 
@@ -266,7 +280,7 @@ ___
 
 #### Defined in
 
-[DOM/Router.ts:503](https://github.com/Frank-Mayer/photon/blob/b46be6d/DOM/Router.ts#L503)
+[DOM/Router.ts:524](https://github.com/Frank-Mayer/photon/blob/5fbd3ca/DOM/Router.ts#L524)
 
 ## Methods
 
@@ -282,7 +296,7 @@ Returns the invocation target objects of event's path (objects on which listener
 
 #### Defined in
 
-[DOM/Router.ts:530](https://github.com/Frank-Mayer/photon/blob/b46be6d/DOM/Router.ts#L530)
+[DOM/Router.ts:556](https://github.com/Frank-Mayer/photon/blob/5fbd3ca/DOM/Router.ts#L556)
 
 ___
 
@@ -298,7 +312,7 @@ If invoked when the cancelable attribute value is true, and while executing a li
 
 #### Defined in
 
-[DOM/Router.ts:540](https://github.com/Frank-Mayer/photon/blob/b46be6d/DOM/Router.ts#L540)
+[DOM/Router.ts:567](https://github.com/Frank-Mayer/photon/blob/5fbd3ca/DOM/Router.ts#L567)
 
 ___
 
@@ -314,7 +328,7 @@ Invoking this method prevents event from reaching any registered event listeners
 
 #### Defined in
 
-[DOM/Router.ts:546](https://github.com/Frank-Mayer/photon/blob/b46be6d/DOM/Router.ts#L546)
+[DOM/Router.ts:583](https://github.com/Frank-Mayer/photon/blob/5fbd3ca/DOM/Router.ts#L583)
 
 ___
 
@@ -330,4 +344,4 @@ When dispatched in a tree, invoking this method prevents event from reaching any
 
 #### Defined in
 
-[DOM/Router.ts:554](https://github.com/Frank-Mayer/photon/blob/b46be6d/DOM/Router.ts#L554)
+[DOM/Router.ts:592](https://github.com/Frank-Mayer/photon/blob/5fbd3ca/DOM/Router.ts#L592)

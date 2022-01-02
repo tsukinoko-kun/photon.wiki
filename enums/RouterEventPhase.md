@@ -1,4 +1,4 @@
-[@frank-mayer/photon](../README) / [Exports](../modules) / RouterEventPhase
+[@frank-mayer/photon](./README) / [Exports](./modules) / RouterEventPhase
 
 # Enumeration: RouterEventPhase
 
@@ -19,7 +19,7 @@
 
 #### Defined in
 
-[DOM/Router.ts:453](https://github.com/Frank-Mayer/photon/blob/b46be6d/DOM/Router.ts#L453)
+[DOM/Router.ts:468](https://github.com/Frank-Mayer/photon/blob/5fbd3ca/DOM/Router.ts#L468)
 
 ___
 
@@ -29,7 +29,7 @@ ___
 
 #### Defined in
 
-[DOM/Router.ts:454](https://github.com/Frank-Mayer/photon/blob/b46be6d/DOM/Router.ts#L454)
+[DOM/Router.ts:469](https://github.com/Frank-Mayer/photon/blob/5fbd3ca/DOM/Router.ts#L469)
 
 ___
 
@@ -39,7 +39,7 @@ ___
 
 #### Defined in
 
-[DOM/Router.ts:452](https://github.com/Frank-Mayer/photon/blob/b46be6d/DOM/Router.ts#L452)
+[DOM/Router.ts:467](https://github.com/Frank-Mayer/photon/blob/5fbd3ca/DOM/Router.ts#L467)
 
 ___
 
@@ -49,4 +49,4 @@ ___
 
 #### Defined in
 
-[DOM/Router.ts:451](https://github.com/Frank-Mayer/photon/blob/b46be6d/DOM/Router.ts#L451)
+[DOM/Router.ts:466](https://github.com/Frank-Mayer/photon/blob/5fbd3ca/DOM/Router.ts#L466)
