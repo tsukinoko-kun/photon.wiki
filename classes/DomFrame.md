@@ -16,6 +16,7 @@ Inject code from another html-file into an existing HTMLElement.
 - [element](DomFrame#element)
 - [permaCache](DomFrame#permacache)
 - [requestOptions](DomFrame#requestoptions)
+- [root](DomFrame#root)
 
 ### Methods
 
@@ -39,18 +40,17 @@ Inject code from another html-file into an existing HTMLElement.
 
 ### constructor
 
-• **new DomFrame**(`selector`, `basePath?`)
+• **new DomFrame**(`options`)
 
 #### Parameters
 
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `selector` | `string` | DOM query selector for the target Element |
-| `basePath` | `string` | the root location used to resolve the requested files (default is server root) |
+| Name | Type |
+| :------ | :------ |
+| `options` | [`DomFrameOptions`](./DomFrameOptions) |
 
 #### Defined in
 
-[DOM/DomFrame.ts:23](https://github.com/Frank-Mayer/photon/blob/5fbd3ca/DOM/DomFrame.ts#L23)
+[DOM/DomFrame.ts:29](https://github.com/Frank-Mayer/photon/blob/f39ffa2/DOM/DomFrame.ts#L29)
 
 ## Properties
 
@@ -60,17 +60,17 @@ Inject code from another html-file into an existing HTMLElement.
 
 #### Defined in
 
-[DOM/DomFrame.ts:8](https://github.com/Frank-Mayer/photon/blob/5fbd3ca/DOM/DomFrame.ts#L8)
+[DOM/DomFrame.ts:18](https://github.com/Frank-Mayer/photon/blob/f39ffa2/DOM/DomFrame.ts#L18)
 
 ___
 
 ### element
 
-• `Private` `Readonly` **element**: `HTMLElement`
+• `Readonly` **element**: `HTMLElement`
 
 #### Defined in
 
-[DOM/DomFrame.ts:7](https://github.com/Frank-Mayer/photon/blob/5fbd3ca/DOM/DomFrame.ts#L7)
+[DOM/DomFrame.ts:16](https://github.com/Frank-Mayer/photon/blob/f39ffa2/DOM/DomFrame.ts#L16)
 
 ___
 
@@ -80,7 +80,7 @@ ___
 
 #### Defined in
 
-[DOM/DomFrame.ts:48](https://github.com/Frank-Mayer/photon/blob/5fbd3ca/DOM/DomFrame.ts#L48)
+[DOM/DomFrame.ts:61](https://github.com/Frank-Mayer/photon/blob/f39ffa2/DOM/DomFrame.ts#L61)
 
 ___
 
@@ -92,7 +92,17 @@ Options to be used at the fetch request.
 
 #### Defined in
 
-[DOM/DomFrame.ts:13](https://github.com/Frank-Mayer/photon/blob/5fbd3ca/DOM/DomFrame.ts#L13)
+[DOM/DomFrame.ts:23](https://github.com/Frank-Mayer/photon/blob/f39ffa2/DOM/DomFrame.ts#L23)
+
+___
+
+### root
+
+• `Private` `Readonly` **root**: `HTMLElement` \| `ShadowRoot`
+
+#### Defined in
+
+[DOM/DomFrame.ts:17](https://github.com/Frank-Mayer/photon/blob/f39ffa2/DOM/DomFrame.ts#L17)
 
 ## Methods
 
@@ -116,7 +126,7 @@ Appends an event listener for events whose type attribute value is type. The cal
 
 #### Defined in
 
-[DOM/DomFrame.ts:186](https://github.com/Frank-Mayer/photon/blob/5fbd3ca/DOM/DomFrame.ts#L186)
+[DOM/DomFrame.ts:199](https://github.com/Frank-Mayer/photon/blob/f39ffa2/DOM/DomFrame.ts#L199)
 
 ___
 
@@ -141,7 +151,7 @@ the created Animation object instance.
 
 #### Defined in
 
-[DOM/DomFrame.ts:168](https://github.com/Frank-Mayer/photon/blob/5fbd3ca/DOM/DomFrame.ts#L168)
+[DOM/DomFrame.ts:181](https://github.com/Frank-Mayer/photon/blob/f39ffa2/DOM/DomFrame.ts#L181)
 
 ___
 
@@ -157,7 +167,7 @@ Clear the frames content.
 
 #### Defined in
 
-[DOM/DomFrame.ts:129](https://github.com/Frank-Mayer/photon/blob/5fbd3ca/DOM/DomFrame.ts#L129)
+[DOM/DomFrame.ts:143](https://github.com/Frank-Mayer/photon/blob/f39ffa2/DOM/DomFrame.ts#L143)
 
 ___
 
@@ -173,7 +183,7 @@ an `Array` of all `Animation` objects currently in effect whose target elements 
 
 #### Defined in
 
-[DOM/DomFrame.ts:178](https://github.com/Frank-Mayer/photon/blob/5fbd3ca/DOM/DomFrame.ts#L178)
+[DOM/DomFrame.ts:191](https://github.com/Frank-Mayer/photon/blob/f39ffa2/DOM/DomFrame.ts#L191)
 
 ___
 
@@ -189,7 +199,7 @@ Returns a `DOMRect` object providing information about the size of an element an
 
 #### Defined in
 
-[DOM/DomFrame.ts:144](https://github.com/Frank-Mayer/photon/blob/5fbd3ca/DOM/DomFrame.ts#L144)
+[DOM/DomFrame.ts:157](https://github.com/Frank-Mayer/photon/blob/f39ffa2/DOM/DomFrame.ts#L157)
 
 ___
 
@@ -205,7 +215,7 @@ Allows for manipulation of element's class content attribute as a set of whitesp
 
 #### Defined in
 
-[DOM/DomFrame.ts:208](https://github.com/Frank-Mayer/photon/blob/5fbd3ca/DOM/DomFrame.ts#L208)
+[DOM/DomFrame.ts:221](https://github.com/Frank-Mayer/photon/blob/f39ffa2/DOM/DomFrame.ts#L221)
 
 ___
 
@@ -221,23 +231,23 @@ Returns a collection of `DOMRect` objects (`DOMRectList`) that indicate the boun
 
 #### Defined in
 
-[DOM/DomFrame.ts:151](https://github.com/Frank-Mayer/photon/blob/5fbd3ca/DOM/DomFrame.ts#L151)
+[DOM/DomFrame.ts:164](https://github.com/Frank-Mayer/photon/blob/f39ffa2/DOM/DomFrame.ts#L164)
 
 ___
 
 ### getHtmlRef
 
-▸ **getHtmlRef**(): `HTMLElement`
+▸ **getHtmlRef**(): `HTMLElement` \| `ShadowRoot`
 
 Returns a reference to the `HTMLElement` that is controlled by this `DomFrame`
 
 #### Returns
 
-`HTMLElement`
+`HTMLElement` \| `ShadowRoot`
 
 #### Defined in
 
-[DOM/DomFrame.ts:158](https://github.com/Frank-Mayer/photon/blob/5fbd3ca/DOM/DomFrame.ts#L158)
+[DOM/DomFrame.ts:171](https://github.com/Frank-Mayer/photon/blob/f39ffa2/DOM/DomFrame.ts#L171)
 
 ___
 
@@ -253,7 +263,7 @@ returns a copy of the request options used for components and subpages
 
 #### Defined in
 
-[DOM/DomFrame.ts:44](https://github.com/Frank-Mayer/photon/blob/5fbd3ca/DOM/DomFrame.ts#L44)
+[DOM/DomFrame.ts:57](https://github.com/Frank-Mayer/photon/blob/f39ffa2/DOM/DomFrame.ts#L57)
 
 ___
 
@@ -269,7 +279,7 @@ Returns the `CSSStyleDeclaration`of the HTMLElement this `DomFrame` is controlli
 
 #### Defined in
 
-[DOM/DomFrame.ts:201](https://github.com/Frank-Mayer/photon/blob/5fbd3ca/DOM/DomFrame.ts#L201)
+[DOM/DomFrame.ts:214](https://github.com/Frank-Mayer/photon/blob/f39ffa2/DOM/DomFrame.ts#L214)
 
 ___
 
@@ -291,7 +301,7 @@ Gets the content at the specified path on the server and injects it into the Fra
 
 #### Defined in
 
-[DOM/DomFrame.ts:74](https://github.com/Frank-Mayer/photon/blob/5fbd3ca/DOM/DomFrame.ts#L74)
+[DOM/DomFrame.ts:87](https://github.com/Frank-Mayer/photon/blob/f39ffa2/DOM/DomFrame.ts#L87)
 
 ___
 
@@ -314,7 +324,7 @@ Set the `innerHTML` as string manually
 
 #### Defined in
 
-[DOM/DomFrame.ts:122](https://github.com/Frank-Mayer/photon/blob/5fbd3ca/DOM/DomFrame.ts#L122)
+[DOM/DomFrame.ts:136](https://github.com/Frank-Mayer/photon/blob/f39ffa2/DOM/DomFrame.ts#L136)
 
 ___
 
@@ -334,7 +344,7 @@ ___
 
 #### Defined in
 
-[DOM/DomFrame.ts:50](https://github.com/Frank-Mayer/photon/blob/5fbd3ca/DOM/DomFrame.ts#L50)
+[DOM/DomFrame.ts:63](https://github.com/Frank-Mayer/photon/blob/f39ffa2/DOM/DomFrame.ts#L63)
 
 ___
 
@@ -356,7 +366,7 @@ Scrolls the element's parent container to make shure that the element on which t
 
 #### Defined in
 
-[DOM/DomFrame.ts:136](https://github.com/Frank-Mayer/photon/blob/5fbd3ca/DOM/DomFrame.ts#L136)
+[DOM/DomFrame.ts:150](https://github.com/Frank-Mayer/photon/blob/f39ffa2/DOM/DomFrame.ts#L150)
 
 ___
 
@@ -380,4 +390,4 @@ for security reasons the `mode` will always be `"same-origin"`
 
 #### Defined in
 
-[DOM/DomFrame.ts:37](https://github.com/Frank-Mayer/photon/blob/5fbd3ca/DOM/DomFrame.ts#L37)
+[DOM/DomFrame.ts:50](https://github.com/Frank-Mayer/photon/blob/f39ffa2/DOM/DomFrame.ts#L50)

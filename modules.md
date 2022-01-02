@@ -18,6 +18,7 @@
 
 ### Interfaces
 
+- [DomFrameOptions](interfaces/DomFrameOptions)
 - [MultiLanguageRouterOptions](interfaces/MultiLanguageRouterOptions)
 - [RouterEventMap](interfaces/RouterEventMap)
 - [RouterOptions](interfaces/RouterOptions)
@@ -48,7 +49,7 @@
 
 #### Defined in
 
-[DOM/Router.ts:6](https://github.com/Frank-Mayer/photon/blob/5fbd3ca/DOM/Router.ts#L6)
+[DOM/Router.ts:6](https://github.com/Frank-Mayer/photon/blob/f39ffa2/DOM/Router.ts#L6)
 
 ___
 
@@ -60,7 +61,7 @@ ___
 
 #### Defined in
 
-[DOM/MultiLanguageRouter.ts:6](https://github.com/Frank-Mayer/photon/blob/5fbd3ca/DOM/MultiLanguageRouter.ts#L6)
+[DOM/MultiLanguageRouter.ts:6](https://github.com/Frank-Mayer/photon/blob/f39ffa2/DOM/MultiLanguageRouter.ts#L6)
 
 ## Functions
 
@@ -82,7 +83,7 @@ ___
 
 #### Defined in
 
-[Timing/Delay.ts:6](https://github.com/Frank-Mayer/photon/blob/5fbd3ca/Timing/Delay.ts#L6)
+[Timing/Delay.ts:6](https://github.com/Frank-Mayer/photon/blob/f39ffa2/Timing/Delay.ts#L6)
 
 ___
 
@@ -112,7 +113,7 @@ The doOnce function executes a callback only one time
 
 #### Defined in
 
-[Timing/DoOnce.ts:9](https://github.com/Frank-Mayer/photon/blob/5fbd3ca/Timing/DoOnce.ts#L9)
+[Timing/DoOnce.ts:9](https://github.com/Frank-Mayer/photon/blob/f39ffa2/Timing/DoOnce.ts#L9)
 
 ▸ **doOnce**<`T`, `E`\>(`callback`, `err`): `Promise`<`T`\>
 
@@ -140,7 +141,7 @@ The doOnce function executes a callback only one time. if the callback function 
 
 #### Defined in
 
-[Timing/DoOnce.ts:14](https://github.com/Frank-Mayer/photon/blob/5fbd3ca/Timing/DoOnce.ts#L14)
+[Timing/DoOnce.ts:14](https://github.com/Frank-Mayer/photon/blob/f39ffa2/Timing/DoOnce.ts#L14)
 
 ___
 
@@ -168,7 +169,7 @@ The doOnce function executes a callback only one time
 
 #### Defined in
 
-[Timing/DoOnce.ts:32](https://github.com/Frank-Mayer/photon/blob/5fbd3ca/Timing/DoOnce.ts#L32)
+[Timing/DoOnce.ts:32](https://github.com/Frank-Mayer/photon/blob/f39ffa2/Timing/DoOnce.ts#L32)
 
 ▸ **doOnceSync**<`T`, `E`\>(`callback`, `err`): `T` \| `E`
 
@@ -194,7 +195,7 @@ The doOnce function executes a callback only one time. if the callback function 
 
 #### Defined in
 
-[Timing/DoOnce.ts:36](https://github.com/Frank-Mayer/photon/blob/5fbd3ca/Timing/DoOnce.ts#L36)
+[Timing/DoOnce.ts:36](https://github.com/Frank-Mayer/photon/blob/f39ffa2/Timing/DoOnce.ts#L36)
 
 ___
 
@@ -217,7 +218,7 @@ Simple 32 bit hash.
 
 #### Defined in
 
-[Math/hash.ts:5](https://github.com/Frank-Mayer/photon/blob/5fbd3ca/Math/hash.ts#L5)
+[Math/hash.ts:5](https://github.com/Frank-Mayer/photon/blob/f39ffa2/Math/hash.ts#L5)
 
 ___
 
@@ -239,7 +240,7 @@ SHA-1 160 bit hash.
 
 #### Defined in
 
-[Math/hash.ts:31](https://github.com/Frank-Mayer/photon/blob/5fbd3ca/Math/hash.ts#L31)
+[Math/hash.ts:31](https://github.com/Frank-Mayer/photon/blob/f39ffa2/Math/hash.ts#L31)
 
 ___
 
@@ -264,4 +265,4 @@ Sets a timer that will get reset on the next call
 
 #### Defined in
 
-[Timing/Delay.ts:16](https://github.com/Frank-Mayer/photon/blob/5fbd3ca/Timing/Delay.ts#L16)
+[Timing/Delay.ts:16](https://github.com/Frank-Mayer/photon/blob/f39ffa2/Timing/Delay.ts#L16)

@@ -38,7 +38,7 @@ Fallback language if auto detection failed
 
 #### Defined in
 
-[DOM/MultiLanguageRouter.ts:200](https://github.com/Frank-Mayer/photon/blob/5fbd3ca/DOM/MultiLanguageRouter.ts#L200)
+[DOM/MultiLanguageRouter.ts:200](https://github.com/Frank-Mayer/photon/blob/f39ffa2/DOM/MultiLanguageRouter.ts#L200)
 
 ___
 
@@ -46,7 +46,7 @@ ___
 
 • `Optional` **ext**: ``"html"`` \| ``"htm"`` \| ``"xht"`` \| ``"xhtml"`` \| ``"sgml"`` \| ``"php"`` \| ``"xml"``
 
-File extension, default is html
+File extension, default is html.
 
 #### Inherited from
 
@@ -54,7 +54,7 @@ File extension, default is html
 
 #### Defined in
 
-[DOM/Router.ts:33](https://github.com/Frank-Mayer/photon/blob/5fbd3ca/DOM/Router.ts#L33)
+[DOM/Router.ts:33](https://github.com/Frank-Mayer/photon/blob/f39ffa2/DOM/Router.ts#L33)
 
 ___
 
@@ -70,7 +70,7 @@ ___
 
 #### Defined in
 
-[DOM/Router.ts:27](https://github.com/Frank-Mayer/photon/blob/5fbd3ca/DOM/Router.ts#L27)
+[DOM/Router.ts:27](https://github.com/Frank-Mayer/photon/blob/f39ffa2/DOM/Router.ts#L27)
 
 ___
 
@@ -86,7 +86,7 @@ ___
 
 #### Defined in
 
-[DOM/Router.ts:19](https://github.com/Frank-Mayer/photon/blob/5fbd3ca/DOM/Router.ts#L19)
+[DOM/Router.ts:19](https://github.com/Frank-Mayer/photon/blob/f39ffa2/DOM/Router.ts#L19)
 
 ___
 
@@ -102,7 +102,7 @@ Set this to `true` if you want the home page to be displayed as website root, `f
 
 #### Defined in
 
-[DOM/Router.ts:25](https://github.com/Frank-Mayer/photon/blob/5fbd3ca/DOM/Router.ts#L25)
+[DOM/Router.ts:25](https://github.com/Frank-Mayer/photon/blob/f39ffa2/DOM/Router.ts#L25)
 
 ___
 
@@ -118,7 +118,7 @@ Home page (default is `"home"`).
 
 #### Defined in
 
-[DOM/Router.ts:23](https://github.com/Frank-Mayer/photon/blob/5fbd3ca/DOM/Router.ts#L23)
+[DOM/Router.ts:23](https://github.com/Frank-Mayer/photon/blob/f39ffa2/DOM/Router.ts#L23)
 
 ___
 
@@ -130,7 +130,7 @@ ___
 
 #### Defined in
 
-[DOM/MultiLanguageRouter.ts:198](https://github.com/Frank-Mayer/photon/blob/5fbd3ca/DOM/MultiLanguageRouter.ts#L198)
+[DOM/MultiLanguageRouter.ts:198](https://github.com/Frank-Mayer/photon/blob/f39ffa2/DOM/MultiLanguageRouter.ts#L198)
 
 ___
 
@@ -146,7 +146,7 @@ The `HTMLElement` to push the current page title as class (default is `document.
 
 #### Defined in
 
-[DOM/Router.ts:29](https://github.com/Frank-Mayer/photon/blob/5fbd3ca/DOM/Router.ts#L29)
+[DOM/Router.ts:29](https://github.com/Frank-Mayer/photon/blob/f39ffa2/DOM/Router.ts#L29)
 
 ___
 
@@ -162,7 +162,7 @@ Set of all available subpages
 
 #### Defined in
 
-[DOM/Router.ts:21](https://github.com/Frank-Mayer/photon/blob/5fbd3ca/DOM/Router.ts#L21)
+[DOM/Router.ts:21](https://github.com/Frank-Mayer/photon/blob/f39ffa2/DOM/Router.ts#L21)
 
 ## Methods
 
@@ -188,4 +188,4 @@ If the title of the tab should be updated with the subpage, put a function in he
 
 #### Defined in
 
-[DOM/Router.ts:31](https://github.com/Frank-Mayer/photon/blob/5fbd3ca/DOM/Router.ts#L31)
+[DOM/Router.ts:31](https://github.com/Frank-Mayer/photon/blob/f39ffa2/DOM/Router.ts#L31)
