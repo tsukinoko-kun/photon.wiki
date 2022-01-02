@@ -70,7 +70,7 @@
 
 #### Defined in
 
-[DOM/Router.ts:481](https://github.com/Frank-Mayer/photon/blob/f39ffa2/DOM/Router.ts#L481)
+[DOM/Router.ts:485](https://github.com/Frank-Mayer/photon/blob/af7006f/DOM/Router.ts#L485)
 
 ## Properties
 
@@ -80,7 +80,7 @@
 
 #### Defined in
 
-[DOM/Router.ts:604](https://github.com/Frank-Mayer/photon/blob/f39ffa2/DOM/Router.ts#L604)
+[DOM/Router.ts:608](https://github.com/Frank-Mayer/photon/blob/af7006f/DOM/Router.ts#L608)
 
 ___
 
@@ -90,7 +90,7 @@ ___
 
 #### Defined in
 
-[DOM/Router.ts:605](https://github.com/Frank-Mayer/photon/blob/f39ffa2/DOM/Router.ts#L605)
+[DOM/Router.ts:609](https://github.com/Frank-Mayer/photon/blob/af7006f/DOM/Router.ts#L609)
 
 ___
 
@@ -100,7 +100,7 @@ ___
 
 #### Defined in
 
-[DOM/Router.ts:606](https://github.com/Frank-Mayer/photon/blob/f39ffa2/DOM/Router.ts#L606)
+[DOM/Router.ts:610](https://github.com/Frank-Mayer/photon/blob/af7006f/DOM/Router.ts#L610)
 
 ___
 
@@ -110,7 +110,7 @@ ___
 
 #### Defined in
 
-[DOM/Router.ts:607](https://github.com/Frank-Mayer/photon/blob/f39ffa2/DOM/Router.ts#L607)
+[DOM/Router.ts:611](https://github.com/Frank-Mayer/photon/blob/af7006f/DOM/Router.ts#L611)
 
 ___
 
@@ -120,7 +120,7 @@ ___
 
 #### Defined in
 
-[DOM/Router.ts:522](https://github.com/Frank-Mayer/photon/blob/f39ffa2/DOM/Router.ts#L522)
+[DOM/Router.ts:526](https://github.com/Frank-Mayer/photon/blob/af7006f/DOM/Router.ts#L526)
 
 ___
 
@@ -130,7 +130,7 @@ ___
 
 #### Defined in
 
-[DOM/Router.ts:480](https://github.com/Frank-Mayer/photon/blob/f39ffa2/DOM/Router.ts#L480)
+[DOM/Router.ts:484](https://github.com/Frank-Mayer/photon/blob/af7006f/DOM/Router.ts#L484)
 
 ___
 
@@ -142,7 +142,7 @@ Returns true or false depending on how event was initialized. Its return value d
 
 #### Defined in
 
-[DOM/Router.ts:510](https://github.com/Frank-Mayer/photon/blob/f39ffa2/DOM/Router.ts#L510)
+[DOM/Router.ts:514](https://github.com/Frank-Mayer/photon/blob/af7006f/DOM/Router.ts#L514)
 
 ___
 
@@ -154,7 +154,7 @@ Returns true or false depending on how event was initialized. True if event invo
 
 #### Defined in
 
-[DOM/Router.ts:515](https://github.com/Frank-Mayer/photon/blob/f39ffa2/DOM/Router.ts#L515)
+[DOM/Router.ts:519](https://github.com/Frank-Mayer/photon/blob/af7006f/DOM/Router.ts#L519)
 
 ___
 
@@ -166,7 +166,7 @@ Returns the object whose event listener's callback is currently being invoked.
 
 #### Defined in
 
-[DOM/Router.ts:520](https://github.com/Frank-Mayer/photon/blob/f39ffa2/DOM/Router.ts#L520)
+[DOM/Router.ts:524](https://github.com/Frank-Mayer/photon/blob/af7006f/DOM/Router.ts#L524)
 
 ___
 
@@ -178,7 +178,7 @@ Returns the event's phase, which is one of NONE, CAPTURING_PHASE, AT_TARGET, and
 
 #### Defined in
 
-[DOM/Router.ts:538](https://github.com/Frank-Mayer/photon/blob/f39ffa2/DOM/Router.ts#L538)
+[DOM/Router.ts:542](https://github.com/Frank-Mayer/photon/blob/af7006f/DOM/Router.ts#L542)
 
 ___
 
@@ -190,7 +190,7 @@ Returns true if event was dispatched by the user agent, and false otherwise.
 
 #### Defined in
 
-[DOM/Router.ts:543](https://github.com/Frank-Mayer/photon/blob/f39ffa2/DOM/Router.ts#L543)
+[DOM/Router.ts:547](https://github.com/Frank-Mayer/photon/blob/af7006f/DOM/Router.ts#L547)
 
 ___
 
@@ -200,7 +200,7 @@ ___
 
 #### Defined in
 
-[DOM/Router.ts:505](https://github.com/Frank-Mayer/photon/blob/f39ffa2/DOM/Router.ts#L505)
+[DOM/Router.ts:509](https://github.com/Frank-Mayer/photon/blob/af7006f/DOM/Router.ts#L509)
 
 ___
 
@@ -212,7 +212,7 @@ Returns the object to which event is dispatched (its target).
 
 #### Defined in
 
-[DOM/Router.ts:548](https://github.com/Frank-Mayer/photon/blob/f39ffa2/DOM/Router.ts#L548)
+[DOM/Router.ts:552](https://github.com/Frank-Mayer/photon/blob/af7006f/DOM/Router.ts#L552)
 
 ___
 
@@ -224,7 +224,7 @@ Returns the event's timestamp as the number of milliseconds measured relative to
 
 #### Defined in
 
-[DOM/Router.ts:553](https://github.com/Frank-Mayer/photon/blob/f39ffa2/DOM/Router.ts#L553)
+[DOM/Router.ts:557](https://github.com/Frank-Mayer/photon/blob/af7006f/DOM/Router.ts#L557)
 
 ___
 
@@ -236,7 +236,7 @@ Returns the type of event, e.g. "click", "hashchange", or "submit".
 
 #### Defined in
 
-[DOM/Router.ts:558](https://github.com/Frank-Mayer/photon/blob/f39ffa2/DOM/Router.ts#L558)
+[DOM/Router.ts:562](https://github.com/Frank-Mayer/photon/blob/af7006f/DOM/Router.ts#L562)
 
 ___
 
@@ -246,7 +246,7 @@ ___
 
 #### Defined in
 
-[DOM/Router.ts:503](https://github.com/Frank-Mayer/photon/blob/f39ffa2/DOM/Router.ts#L503)
+[DOM/Router.ts:507](https://github.com/Frank-Mayer/photon/blob/af7006f/DOM/Router.ts#L507)
 
 ## Accessors
 
@@ -262,7 +262,7 @@ Returns true if preventDefault() was invoked successfully to indicate cancelatio
 
 #### Defined in
 
-[DOM/Router.ts:527](https://github.com/Frank-Mayer/photon/blob/f39ffa2/DOM/Router.ts#L527)
+[DOM/Router.ts:531](https://github.com/Frank-Mayer/photon/blob/af7006f/DOM/Router.ts#L531)
 
 • `set` **defaultPrevented**(`v`): `void`
 
@@ -280,7 +280,7 @@ Returns true if preventDefault() was invoked successfully to indicate cancelatio
 
 #### Defined in
 
-[DOM/Router.ts:531](https://github.com/Frank-Mayer/photon/blob/f39ffa2/DOM/Router.ts#L531)
+[DOM/Router.ts:535](https://github.com/Frank-Mayer/photon/blob/af7006f/DOM/Router.ts#L535)
 
 ## Methods
 
@@ -296,7 +296,7 @@ Returns the invocation target objects of event's path (objects on which listener
 
 #### Defined in
 
-[DOM/Router.ts:563](https://github.com/Frank-Mayer/photon/blob/f39ffa2/DOM/Router.ts#L563)
+[DOM/Router.ts:567](https://github.com/Frank-Mayer/photon/blob/af7006f/DOM/Router.ts#L567)
 
 ___
 
@@ -312,7 +312,7 @@ If invoked when the cancelable attribute value is true, and while executing a li
 
 #### Defined in
 
-[DOM/Router.ts:574](https://github.com/Frank-Mayer/photon/blob/f39ffa2/DOM/Router.ts#L574)
+[DOM/Router.ts:578](https://github.com/Frank-Mayer/photon/blob/af7006f/DOM/Router.ts#L578)
 
 ___
 
@@ -328,7 +328,7 @@ Invoking this method prevents event from reaching any registered event listeners
 
 #### Defined in
 
-[DOM/Router.ts:590](https://github.com/Frank-Mayer/photon/blob/f39ffa2/DOM/Router.ts#L590)
+[DOM/Router.ts:594](https://github.com/Frank-Mayer/photon/blob/af7006f/DOM/Router.ts#L594)
 
 ___
 
@@ -344,4 +344,4 @@ When dispatched in a tree, invoking this method prevents event from reaching any
 
 #### Defined in
 
-[DOM/Router.ts:599](https://github.com/Frank-Mayer/photon/blob/f39ffa2/DOM/Router.ts#L599)
+[DOM/Router.ts:603](https://github.com/Frank-Mayer/photon/blob/af7006f/DOM/Router.ts#L603)

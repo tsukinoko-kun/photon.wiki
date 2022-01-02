@@ -17,7 +17,7 @@
 
 #### Defined in
 
-[DOM/Router.ts:464](https://github.com/Frank-Mayer/photon/blob/f39ffa2/DOM/Router.ts#L464)
+[DOM/Router.ts:468](https://github.com/Frank-Mayer/photon/blob/af7006f/DOM/Router.ts#L468)
 
 ___
 
@@ -27,4 +27,4 @@ ___
 
 #### Defined in
 
-[DOM/Router.ts:465](https://github.com/Frank-Mayer/photon/blob/f39ffa2/DOM/Router.ts#L465)
+[DOM/Router.ts:469](https://github.com/Frank-Mayer/photon/blob/af7006f/DOM/Router.ts#L469)
