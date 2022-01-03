@@ -49,19 +49,19 @@
 
 #### Defined in
 
-[DOM/Router.ts:6](https://github.com/Frank-Mayer/photon/blob/af7006f/DOM/Router.ts#L6)
+[DOM/Router.ts:6](https://github.com/Frank-Mayer/photon/blob/231d599/DOM/Router.ts#L6)
 
 ___
 
 ### language
 
-Ƭ **language**: ``"ab"`` \| ``"aa"`` \| ``"af"`` \| ``"ak"`` \| ``"sq"`` \| ``"am"`` \| ``"ar"`` \| ``"an"`` \| ``"hy"`` \| ``"as"`` \| ``"av"`` \| ``"ae"`` \| ``"ay"`` \| ``"az"`` \| ``"bm"`` \| ``"ba"`` \| ``"eu"`` \| ``"be"`` \| ``"bn"`` \| ``"bh"`` \| ``"bi"`` \| ``"bs"`` \| ``"br"`` \| ``"bg"`` \| ``"my"`` \| ``"ca"`` \| ``"ch"`` \| ``"ce"`` \| ``"ny"`` \| ``"zh"`` \| ``"cv"`` \| ``"kw"`` \| ``"co"`` \| ``"cr"`` \| ``"hr"`` \| ``"cs"`` \| ``"da"`` \| ``"dv"`` \| ``"nl"`` \| ``"dz"`` \| ``"en"`` \| ``"eo"`` \| ``"et"`` \| ``"ee"`` \| ``"fo"`` \| ``"fj"`` \| ``"fi"`` \| ``"fr"`` \| ``"ff"`` \| ``"gl"`` \| ``"ka"`` \| ``"de"`` \| ``"el"`` \| ``"gn"`` \| ``"gu"`` \| ``"ht"`` \| ``"ha"`` \| ``"he"`` \| ``"hz"`` \| ``"hi"`` \| ``"ho"`` \| ``"hu"`` \| ``"ia"`` \| ``"id"`` \| ``"ie"`` \| ``"ga"`` \| ``"ig"`` \| ``"ik"`` \| ``"io"`` \| ``"is"`` \| ``"it"`` \| ``"iu"`` \| ``"ja"`` \| ``"jv"`` \| ``"kl"`` \| ``"kn"`` \| ``"kr"`` \| ``"ks"`` \| ``"kk"`` \| ``"km"`` \| ``"ki"`` \| ``"rw"`` \| ``"ky"`` \| ``"kv"`` \| ``"kg"`` \| ``"ko"`` \| ``"ku"`` \| ``"kj"`` \| ``"la"`` \| ``"lb"`` \| ``"lg"`` \| ``"li"`` \| ``"ln"`` \| ``"lo"`` \| ``"lt"`` \| ``"lu"`` \| ``"lv"`` \| ``"gv"`` \| ``"mk"`` \| ``"mg"`` \| ``"ms"`` \| ``"ml"`` \| ``"mt"`` \| ``"mi"`` \| ``"mr"`` \| ``"mh"`` \| ``"mn"`` \| ``"na"`` \| ``"nv"`` \| ``"nd"`` \| ``"ne"`` \| ``"ng"`` \| ``"nb"`` \| ``"nn"`` \| ``"no"`` \| ``"ii"`` \| ``"nr"`` \| ``"oc"`` \| ``"oj"`` \| ``"cu"`` \| ``"om"`` \| ``"or"`` \| ``"os"`` \| ``"pa"`` \| ``"pi"`` \| ``"fa"`` \| ``"pl"`` \| ``"ps"`` \| ``"pt"`` \| ``"qu"`` \| ``"rm"`` \| ``"rn"`` \| ``"ro"`` \| ``"ru"`` \| ``"sa"`` \| ``"sc"`` \| ``"sd"`` \| ``"se"`` \| ``"sh"`` \| ``"sm"`` \| ``"sg"`` \| ``"sr"`` \| ``"gd"`` \| ``"sn"`` \| ``"si"`` \| ``"sk"`` \| ``"sl"`` \| ``"so"`` \| ``"st"`` \| ``"es"`` \| ``"su"`` \| ``"sw"`` \| ``"ss"`` \| ``"sv"`` \| ``"ta"`` \| ``"te"`` \| ``"tg"`` \| ``"th"`` \| ``"ti"`` \| ``"bo"`` \| ``"tk"`` \| ``"tl"`` \| ``"tn"`` \| ``"to"`` \| ``"tr"`` \| ``"ts"`` \| ``"tt"`` \| ``"tw"`` \| ``"ty"`` \| ``"ug"`` \| ``"uk"`` \| ``"ur"`` \| ``"uz"`` \| ``"ve"`` \| ``"vi"`` \| ``"vo"`` \| ``"wa"`` \| ``"cy"`` \| ``"wo"`` \| ``"fy"`` \| ``"xh"`` \| ``"yi"`` \| ``"yo"`` \| ``"za"`` \| ``"zu"``
+Ƭ **language**: ``"ab"`` \| ``"aa"`` \| ``"af"`` \| ``"ak"`` \| ``"sq"`` \| ``"am"`` \| ``"ar"`` \| ``"an"`` \| ``"hy"`` \| ``"as"`` \| ``"av"`` \| ``"ae"`` \| ``"ay"`` \| ``"az"`` \| ``"bm"`` \| ``"ba"`` \| ``"eu"`` \| ``"be"`` \| ``"bn"`` \| ``"bh"`` \| ``"bi"`` \| ``"bs"`` \| ``"br"`` \| ``"bg"`` \| ``"my"`` \| ``"ca"`` \| ``"ch"`` \| ``"ce"`` \| ``"ny"`` \| ``"zh"`` \| ``"cv"`` \| ``"kw"`` \| ``"co"`` \| ``"cr"`` \| ``"hr"`` \| ``"cs"`` \| ``"da"`` \| ``"dv"`` \| ``"nl"`` \| ``"dz"`` \| ``"en"`` \| ``"eo"`` \| ``"et"`` \| ``"ee"`` \| ``"fo"`` \| ``"fj"`` \| ``"fi"`` \| ``"fr"`` \| ``"ff"`` \| ``"gl"`` \| ``"ka"`` \| ``"de"`` \| ``"el"`` \| ``"gn"`` \| ``"gu"`` \| ``"ht"`` \| ``"ha"`` \| ``"he"`` \| ``"hz"`` \| ``"hi"`` \| ``"ho"`` \| ``"hu"`` \| ``"ia"`` \| ``"id"`` \| ``"ie"`` \| ``"ga"`` \| ``"ig"`` \| ``"ik"`` \| ``"io"`` \| ``"is"`` \| ``"it"`` \| ``"iu"`` \| ``"ja"`` \| ``"jv"`` \| ``"kl"`` \| ``"kn"`` \| ``"kr"`` \| ``"ks"`` \| ``"kk"`` \| ``"km"`` \| ``"ki"`` \| ``"rw"`` \| ``"ky"`` \| ``"kv"`` \| ``"kg"`` \| ``"ko"`` \| ``"ku"`` \| ``"kj"`` \| ``"la"`` \| ``"lb"`` \| ``"lg"`` \| ``"li"`` \| ``"ln"`` \| ``"lo"`` \| ``"lt"`` \| ``"lu"`` \| ``"lv"`` \| ``"gv"`` \| ``"mk"`` \| ``"mg"`` \| ``"ms"`` \| ``"ml"`` \| ``"mt"`` \| ``"mi"`` \| ``"mr"`` \| ``"mh"`` \| ``"mn"`` \| ``"na"`` \| ``"nv"`` \| ``"nd"`` \| ``"ne"`` \| ``"ng"`` \| ``"nb"`` \| ``"nn"`` \| ``"no"`` \| ``"ii"`` \| ``"nr"`` \| ``"oc"`` \| ``"oj"`` \| ``"cu"`` \| ``"om"`` \| ``"or"`` \| ``"os"`` \| ``"pa"`` \| ``"pi"`` \| ``"fa"`` \| ``"pl"`` \| ``"ps"`` \| ``"pt"`` \| ``"qu"`` \| ``"rm"`` \| ``"rn"`` \| ``"ro"`` \| ``"ru"`` \| ``"sa"`` \| ``"sc"`` \| ``"sd"`` \| ``"se"`` \| ``"sh"`` \| ``"sm"`` \| ``"sg"`` \| ``"sr"`` \| ``"gd"`` \| ``"sn"`` \| ``"si"`` \| ``"sk"`` \| ``"sl"`` \| ``"so"`` \| ``"st"`` \| ``"es"`` \| ``"su"`` \| ``"sw"`` \| ``"ss"`` \| ``"sv"`` \| ``"ta"`` \| ``"te"`` \| ``"tg"`` \| ``"th"`` \| ``"ti"`` \| ``"bo"`` \| ``"tk"`` \| ``"tl"`` \| ``"tn"`` \| ``"to"`` \| ``"tr"`` \| ``"ts"`` \| ``"tt"`` \| ``"tw"`` \| ``"ty"`` \| ``"ug"`` \| ``"uk"`` \| ``"ur"`` \| ``"uz"`` \| ``"ve"`` \| ``"vi"`` \| ``"vo"`` \| ``"wa"`` \| ``"cy"`` \| ``"wo"`` \| ``"fy"`` \| ``"xh"`` \| ``"yi"`` \| ``"yo"`` \| ``"za"`` \| ``"zu"`` \| `string`
 
 [ISO-639-1](https://www.iso.org/iso-639-language-codes.html) Language codes
 
 #### Defined in
 
-[DOM/MultiLanguageRouter.ts:6](https://github.com/Frank-Mayer/photon/blob/af7006f/DOM/MultiLanguageRouter.ts#L6)
+[DOM/MultiLanguageRouter.ts:6](https://github.com/Frank-Mayer/photon/blob/231d599/DOM/MultiLanguageRouter.ts#L6)
 
 ## Functions
 
@@ -83,7 +83,7 @@ ___
 
 #### Defined in
 
-[Timing/Delay.ts:6](https://github.com/Frank-Mayer/photon/blob/af7006f/Timing/Delay.ts#L6)
+[Timing/Delay.ts:6](https://github.com/Frank-Mayer/photon/blob/231d599/Timing/Delay.ts#L6)
 
 ___
 
@@ -113,7 +113,7 @@ The doOnce function executes a callback only one time
 
 #### Defined in
 
-[Timing/DoOnce.ts:9](https://github.com/Frank-Mayer/photon/blob/af7006f/Timing/DoOnce.ts#L9)
+[Timing/DoOnce.ts:9](https://github.com/Frank-Mayer/photon/blob/231d599/Timing/DoOnce.ts#L9)
 
 ▸ **doOnce**<`T`, `E`\>(`callback`, `err`): `Promise`<`T`\>
 
@@ -141,7 +141,7 @@ The doOnce function executes a callback only one time. if the callback function 
 
 #### Defined in
 
-[Timing/DoOnce.ts:14](https://github.com/Frank-Mayer/photon/blob/af7006f/Timing/DoOnce.ts#L14)
+[Timing/DoOnce.ts:14](https://github.com/Frank-Mayer/photon/blob/231d599/Timing/DoOnce.ts#L14)
 
 ___
 
@@ -169,7 +169,7 @@ The doOnce function executes a callback only one time
 
 #### Defined in
 
-[Timing/DoOnce.ts:32](https://github.com/Frank-Mayer/photon/blob/af7006f/Timing/DoOnce.ts#L32)
+[Timing/DoOnce.ts:32](https://github.com/Frank-Mayer/photon/blob/231d599/Timing/DoOnce.ts#L32)
 
 ▸ **doOnceSync**<`T`, `E`\>(`callback`, `err`): `T` \| `E`
 
@@ -195,7 +195,7 @@ The doOnce function executes a callback only one time. if the callback function 
 
 #### Defined in
 
-[Timing/DoOnce.ts:36](https://github.com/Frank-Mayer/photon/blob/af7006f/Timing/DoOnce.ts#L36)
+[Timing/DoOnce.ts:36](https://github.com/Frank-Mayer/photon/blob/231d599/Timing/DoOnce.ts#L36)
 
 ___
 
@@ -218,7 +218,7 @@ Simple 32 bit hash.
 
 #### Defined in
 
-[Math/hash.ts:5](https://github.com/Frank-Mayer/photon/blob/af7006f/Math/hash.ts#L5)
+[Math/hash.ts:5](https://github.com/Frank-Mayer/photon/blob/231d599/Math/hash.ts#L5)
 
 ___
 
@@ -240,7 +240,7 @@ SHA-1 160 bit hash.
 
 #### Defined in
 
-[Math/hash.ts:31](https://github.com/Frank-Mayer/photon/blob/af7006f/Math/hash.ts#L31)
+[Math/hash.ts:31](https://github.com/Frank-Mayer/photon/blob/231d599/Math/hash.ts#L31)
 
 ___
 
@@ -265,4 +265,4 @@ Sets a timer that will get reset on the next call
 
 #### Defined in
 
-[Timing/Delay.ts:16](https://github.com/Frank-Mayer/photon/blob/af7006f/Timing/Delay.ts#L16)
+[Timing/Delay.ts:16](https://github.com/Frank-Mayer/photon/blob/231d599/Timing/Delay.ts#L16)

@@ -19,7 +19,7 @@
 
 #### Defined in
 
-[DOM/Router.ts:479](https://github.com/Frank-Mayer/photon/blob/af7006f/DOM/Router.ts#L479)
+[DOM/Router.ts:486](https://github.com/Frank-Mayer/photon/blob/231d599/DOM/Router.ts#L486)
 
 ___
 
@@ -29,7 +29,7 @@ ___
 
 #### Defined in
 
-[DOM/Router.ts:480](https://github.com/Frank-Mayer/photon/blob/af7006f/DOM/Router.ts#L480)
+[DOM/Router.ts:487](https://github.com/Frank-Mayer/photon/blob/231d599/DOM/Router.ts#L487)
 
 ___
 
@@ -39,7 +39,7 @@ ___
 
 #### Defined in
 
-[DOM/Router.ts:478](https://github.com/Frank-Mayer/photon/blob/af7006f/DOM/Router.ts#L478)
+[DOM/Router.ts:485](https://github.com/Frank-Mayer/photon/blob/231d599/DOM/Router.ts#L485)
 
 ___
 
@@ -49,4 +49,4 @@ ___
 
 #### Defined in
 
-[DOM/Router.ts:477](https://github.com/Frank-Mayer/photon/blob/af7006f/DOM/Router.ts#L477)
+[DOM/Router.ts:484](https://github.com/Frank-Mayer/photon/blob/231d599/DOM/Router.ts#L484)

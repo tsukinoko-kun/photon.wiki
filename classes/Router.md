@@ -65,6 +65,7 @@ You can specify the trigger of a routing anchor tag using the `trigger` attribut
 ### Accessors
 
 - [element](Router#element)
+- [path](Router#path)
 
 ### Methods
 
@@ -98,7 +99,7 @@ You can specify the trigger of a routing anchor tag using the `trigger` attribut
 
 #### Defined in
 
-[DOM/Router.ts:129](https://github.com/Frank-Mayer/photon/blob/af7006f/DOM/Router.ts#L129)
+[DOM/Router.ts:129](https://github.com/Frank-Mayer/photon/blob/231d599/DOM/Router.ts#L129)
 
 ## Properties
 
@@ -110,7 +111,7 @@ Location to store event listeners
 
 #### Defined in
 
-[DOM/Router.ts:121](https://github.com/Frank-Mayer/photon/blob/af7006f/DOM/Router.ts#L121)
+[DOM/Router.ts:121](https://github.com/Frank-Mayer/photon/blob/231d599/DOM/Router.ts#L121)
 
 ___
 
@@ -122,7 +123,7 @@ File extension, default is html
 
 #### Defined in
 
-[DOM/Router.ts:118](https://github.com/Frank-Mayer/photon/blob/af7006f/DOM/Router.ts#L118)
+[DOM/Router.ts:118](https://github.com/Frank-Mayer/photon/blob/231d599/DOM/Router.ts#L118)
 
 ___
 
@@ -134,7 +135,7 @@ The `HTMLElement` to push the current page title as class (default is `document.
 
 #### Defined in
 
-[DOM/Router.ts:105](https://github.com/Frank-Mayer/photon/blob/af7006f/DOM/Router.ts#L105)
+[DOM/Router.ts:105](https://github.com/Frank-Mayer/photon/blob/231d599/DOM/Router.ts#L105)
 
 ___
 
@@ -146,7 +147,7 @@ The sub-page Frame.
 
 #### Defined in
 
-[DOM/Router.ts:80](https://github.com/Frank-Mayer/photon/blob/af7006f/DOM/Router.ts#L80)
+[DOM/Router.ts:80](https://github.com/Frank-Mayer/photon/blob/231d599/DOM/Router.ts#L80)
 
 ___
 
@@ -158,7 +159,7 @@ Set this to `true` if you want the home page to be displayed as website root, `f
 
 #### Defined in
 
-[DOM/Router.ts:95](https://github.com/Frank-Mayer/photon/blob/af7006f/DOM/Router.ts#L95)
+[DOM/Router.ts:95](https://github.com/Frank-Mayer/photon/blob/231d599/DOM/Router.ts#L95)
 
 ___
 
@@ -170,7 +171,7 @@ Home page (default is `"home"`).
 
 #### Defined in
 
-[DOM/Router.ts:100](https://github.com/Frank-Mayer/photon/blob/af7006f/DOM/Router.ts#L100)
+[DOM/Router.ts:100](https://github.com/Frank-Mayer/photon/blob/231d599/DOM/Router.ts#L100)
 
 ___
 
@@ -182,7 +183,7 @@ Currently loaded path on the Frame.
 
 #### Defined in
 
-[DOM/Router.ts:85](https://github.com/Frank-Mayer/photon/blob/af7006f/DOM/Router.ts#L85)
+[DOM/Router.ts:85](https://github.com/Frank-Mayer/photon/blob/231d599/DOM/Router.ts#L85)
 
 ___
 
@@ -208,7 +209,7 @@ If the title of the tab should be updated with the subpage, put a function in he
 
 #### Defined in
 
-[DOM/Router.ts:110](https://github.com/Frank-Mayer/photon/blob/af7006f/DOM/Router.ts#L110)
+[DOM/Router.ts:110](https://github.com/Frank-Mayer/photon/blob/231d599/DOM/Router.ts#L110)
 
 ___
 
@@ -220,7 +221,7 @@ the HTMLElement to push the current page title as class (default is document.bod
 
 #### Defined in
 
-[DOM/Router.ts:115](https://github.com/Frank-Mayer/photon/blob/af7006f/DOM/Router.ts#L115)
+[DOM/Router.ts:115](https://github.com/Frank-Mayer/photon/blob/231d599/DOM/Router.ts#L115)
 
 ___
 
@@ -232,7 +233,7 @@ Set of all available subpages
 
 #### Defined in
 
-[DOM/Router.ts:90](https://github.com/Frank-Mayer/photon/blob/af7006f/DOM/Router.ts#L90)
+[DOM/Router.ts:90](https://github.com/Frank-Mayer/photon/blob/231d599/DOM/Router.ts#L90)
 
 ## Accessors
 
@@ -246,7 +247,23 @@ Set of all available subpages
 
 #### Defined in
 
-[DOM/Router.ts:73](https://github.com/Frank-Mayer/photon/blob/af7006f/DOM/Router.ts#L73)
+[DOM/Router.ts:73](https://github.com/Frank-Mayer/photon/blob/231d599/DOM/Router.ts#L73)
+
+___
+
+### path
+
+• `get` **path**(): `string`[]
+
+Get the current location path as string Array.
+
+#### Returns
+
+`string`[]
+
+#### Defined in
+
+[DOM/Router.ts:168](https://github.com/Frank-Mayer/photon/blob/231d599/DOM/Router.ts#L168)
 
 ## Methods
 
@@ -276,7 +293,7 @@ The addEventListener() method sets up a function that will be called whenever th
 
 #### Defined in
 
-[DOM/Router.ts:391](https://github.com/Frank-Mayer/photon/blob/af7006f/DOM/Router.ts#L391)
+[DOM/Router.ts:398](https://github.com/Frank-Mayer/photon/blob/231d599/DOM/Router.ts#L398)
 
 ___
 
@@ -292,7 +309,7 @@ Gets the name of the page that should be displayed now
 
 #### Defined in
 
-[DOM/Router.ts:237](https://github.com/Frank-Mayer/photon/blob/af7006f/DOM/Router.ts#L237)
+[DOM/Router.ts:244](https://github.com/Frank-Mayer/photon/blob/231d599/DOM/Router.ts#L244)
 
 ___
 
@@ -308,7 +325,7 @@ the current subPage name
 
 #### Defined in
 
-[DOM/Router.ts:261](https://github.com/Frank-Mayer/photon/blob/af7006f/DOM/Router.ts#L261)
+[DOM/Router.ts:268](https://github.com/Frank-Mayer/photon/blob/231d599/DOM/Router.ts#L268)
 
 ___
 
@@ -330,7 +347,7 @@ Links every anchor tags to the Router.
 
 #### Defined in
 
-[DOM/Router.ts:197](https://github.com/Frank-Mayer/photon/blob/af7006f/DOM/Router.ts#L197)
+[DOM/Router.ts:204](https://github.com/Frank-Mayer/photon/blob/231d599/DOM/Router.ts#L204)
 
 ___
 
@@ -350,7 +367,7 @@ ___
 
 #### Defined in
 
-[DOM/Router.ts:356](https://github.com/Frank-Mayer/photon/blob/af7006f/DOM/Router.ts#L356)
+[DOM/Router.ts:363](https://github.com/Frank-Mayer/photon/blob/231d599/DOM/Router.ts#L363)
 
 ___
 
@@ -372,7 +389,7 @@ ___
 
 #### Defined in
 
-[DOM/Router.ts:254](https://github.com/Frank-Mayer/photon/blob/af7006f/DOM/Router.ts#L254)
+[DOM/Router.ts:261](https://github.com/Frank-Mayer/photon/blob/231d599/DOM/Router.ts#L261)
 
 ___
 
@@ -396,7 +413,7 @@ Default subpage location: /content/*.html
 
 #### Defined in
 
-[DOM/Router.ts:247](https://github.com/Frank-Mayer/photon/blob/af7006f/DOM/Router.ts#L247)
+[DOM/Router.ts:254](https://github.com/Frank-Mayer/photon/blob/231d599/DOM/Router.ts#L254)
 
 ___
 
@@ -412,7 +429,7 @@ Preload all subpages in cache if Router.saveData returns `false`
 
 #### Defined in
 
-[DOM/Router.ts:184](https://github.com/Frank-Mayer/photon/blob/af7006f/DOM/Router.ts#L184)
+[DOM/Router.ts:191](https://github.com/Frank-Mayer/photon/blob/231d599/DOM/Router.ts#L191)
 
 ___
 
@@ -434,7 +451,7 @@ Push a new location to the url without reloading the page.
 
 #### Defined in
 
-[DOM/Router.ts:365](https://github.com/Frank-Mayer/photon/blob/af7006f/DOM/Router.ts#L365)
+[DOM/Router.ts:372](https://github.com/Frank-Mayer/photon/blob/231d599/DOM/Router.ts#L372)
 
 ___
 
@@ -462,7 +479,7 @@ ___
 
 #### Defined in
 
-[DOM/Router.ts:412](https://github.com/Frank-Mayer/photon/blob/af7006f/DOM/Router.ts#L412)
+[DOM/Router.ts:419](https://github.com/Frank-Mayer/photon/blob/231d599/DOM/Router.ts#L419)
 
 ___
 
@@ -484,7 +501,7 @@ Replace the location url without reloading the page.
 
 #### Defined in
 
-[DOM/Router.ts:380](https://github.com/Frank-Mayer/photon/blob/af7006f/DOM/Router.ts#L380)
+[DOM/Router.ts:387](https://github.com/Frank-Mayer/photon/blob/231d599/DOM/Router.ts#L387)
 
 ___
 
@@ -508,7 +525,7 @@ Injects the content of a given sub-page into the sub-page Frame.
 
 #### Defined in
 
-[DOM/Router.ts:270](https://github.com/Frank-Mayer/photon/blob/af7006f/DOM/Router.ts#L270)
+[DOM/Router.ts:277](https://github.com/Frank-Mayer/photon/blob/231d599/DOM/Router.ts#L277)
 
 ___
 
@@ -538,7 +555,7 @@ ___
 
 #### Defined in
 
-[DOM/Router.ts:430](https://github.com/Frank-Mayer/photon/blob/af7006f/DOM/Router.ts#L430)
+[DOM/Router.ts:437](https://github.com/Frank-Mayer/photon/blob/231d599/DOM/Router.ts#L437)
 
 ___
 
@@ -554,4 +571,4 @@ Check wether or not to run the router in low data mode
 
 #### Defined in
 
-[DOM/Router.ts:168](https://github.com/Frank-Mayer/photon/blob/af7006f/DOM/Router.ts#L168)
+[DOM/Router.ts:175](https://github.com/Frank-Mayer/photon/blob/231d599/DOM/Router.ts#L175)
