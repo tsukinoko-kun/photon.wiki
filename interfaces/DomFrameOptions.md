@@ -20,7 +20,7 @@ the root location used to resolve the requested files (default is server root)
 
 #### Defined in
 
-[DOM/DomFrame.ts:7](https://github.com/Frank-Mayer/photon/blob/296a592/DOM/DomFrame.ts#L7)
+[DOM/DomFrame.ts:7](https://github.com/Frank-Mayer/photon/blob/779af4b/DOM/DomFrame.ts#L7)
 
 ___
 
@@ -32,7 +32,7 @@ Target Element or DOM query selector for the target Element
 
 #### Defined in
 
-[DOM/DomFrame.ts:5](https://github.com/Frank-Mayer/photon/blob/296a592/DOM/DomFrame.ts#L5)
+[DOM/DomFrame.ts:5](https://github.com/Frank-Mayer/photon/blob/779af4b/DOM/DomFrame.ts#L5)
 
 ___
 
@@ -44,4 +44,4 @@ Encapsulate the DomFrame into ShadowDom. Ignore this option if you don't want en
 
 #### Defined in
 
-[DOM/DomFrame.ts:9](https://github.com/Frank-Mayer/photon/blob/296a592/DOM/DomFrame.ts#L9)
+[DOM/DomFrame.ts:9](https://github.com/Frank-Mayer/photon/blob/779af4b/DOM/DomFrame.ts#L9)
