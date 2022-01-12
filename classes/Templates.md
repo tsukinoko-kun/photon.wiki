@@ -59,7 +59,7 @@ Recursive templates are possible.
 
 #### Defined in
 
-[DOM/Templates.ts:39](https://github.com/Frank-Mayer/photon/blob/779af4b/DOM/Templates.ts#L39)
+[DOM/Templates.ts:39](https://github.com/Frank-Mayer/photon/blob/4e33013/DOM/Templates.ts#L39)
 
 ## Properties
 
@@ -69,7 +69,7 @@ Recursive templates are possible.
 
 #### Defined in
 
-[DOM/Templates.ts:48](https://github.com/Frank-Mayer/photon/blob/779af4b/DOM/Templates.ts#L48)
+[DOM/Templates.ts:48](https://github.com/Frank-Mayer/photon/blob/4e33013/DOM/Templates.ts#L48)
 
 ## Methods
 
@@ -91,7 +91,7 @@ Method to resolve a templates location.
 
 #### Defined in
 
-[DOM/Templates.ts:44](https://github.com/Frank-Mayer/photon/blob/779af4b/DOM/Templates.ts#L44)
+[DOM/Templates.ts:44](https://github.com/Frank-Mayer/photon/blob/4e33013/DOM/Templates.ts#L44)
 
 ___
 
@@ -113,4 +113,4 @@ Resolves the templates asynchronously and recursively.
 
 #### Defined in
 
-[DOM/Templates.ts:54](https://github.com/Frank-Mayer/photon/blob/779af4b/DOM/Templates.ts#L54)
+[DOM/Templates.ts:54](https://github.com/Frank-Mayer/photon/blob/4e33013/DOM/Templates.ts#L54)

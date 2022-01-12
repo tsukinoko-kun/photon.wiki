@@ -51,6 +51,7 @@ Apart from that, `MultiLanguageRouter` behaves exactly like [`Router`](https://g
 - [lastLocation](MultiLanguageRouter#lastlocation)
 - [setWindowTitle](MultiLanguageRouter#setwindowtitle)
 - [siteNameClassPushElement](MultiLanguageRouter#sitenameclasspushelement)
+- [sitemap](MultiLanguageRouter#sitemap)
 
 ### Accessors
 
@@ -95,7 +96,7 @@ Apart from that, `MultiLanguageRouter` behaves exactly like [`Router`](https://g
 
 #### Defined in
 
-[DOM/MultiLanguageRouter.ts:236](https://github.com/Frank-Mayer/photon/blob/779af4b/DOM/MultiLanguageRouter.ts#L236)
+[DOM/MultiLanguageRouter.ts:236](https://github.com/Frank-Mayer/photon/blob/4e33013/DOM/MultiLanguageRouter.ts#L236)
 
 ## Properties
 
@@ -107,7 +108,7 @@ Fallback language if auto detection failed
 
 #### Defined in
 
-[DOM/MultiLanguageRouter.ts:234](https://github.com/Frank-Mayer/photon/blob/779af4b/DOM/MultiLanguageRouter.ts#L234)
+[DOM/MultiLanguageRouter.ts:234](https://github.com/Frank-Mayer/photon/blob/4e33013/DOM/MultiLanguageRouter.ts#L234)
 
 ___
 
@@ -123,7 +124,7 @@ Location to store event listeners
 
 #### Defined in
 
-[DOM/Router.ts:121](https://github.com/Frank-Mayer/photon/blob/779af4b/DOM/Router.ts#L121)
+[DOM/Router.ts:121](https://github.com/Frank-Mayer/photon/blob/4e33013/DOM/Router.ts#L121)
 
 ___
 
@@ -139,7 +140,7 @@ File extension, default is html
 
 #### Defined in
 
-[DOM/Router.ts:118](https://github.com/Frank-Mayer/photon/blob/779af4b/DOM/Router.ts#L118)
+[DOM/Router.ts:118](https://github.com/Frank-Mayer/photon/blob/4e33013/DOM/Router.ts#L118)
 
 ___
 
@@ -155,7 +156,7 @@ The `HTMLElement` to push the current page title as class (default is `document.
 
 #### Defined in
 
-[DOM/Router.ts:105](https://github.com/Frank-Mayer/photon/blob/779af4b/DOM/Router.ts#L105)
+[DOM/Router.ts:105](https://github.com/Frank-Mayer/photon/blob/4e33013/DOM/Router.ts#L105)
 
 ___
 
@@ -171,7 +172,7 @@ The sub-page Frame.
 
 #### Defined in
 
-[DOM/Router.ts:80](https://github.com/Frank-Mayer/photon/blob/779af4b/DOM/Router.ts#L80)
+[DOM/Router.ts:80](https://github.com/Frank-Mayer/photon/blob/4e33013/DOM/Router.ts#L80)
 
 ___
 
@@ -187,7 +188,7 @@ Set this to `true` if you want the home page to be displayed as website root, `f
 
 #### Defined in
 
-[DOM/Router.ts:95](https://github.com/Frank-Mayer/photon/blob/779af4b/DOM/Router.ts#L95)
+[DOM/Router.ts:95](https://github.com/Frank-Mayer/photon/blob/4e33013/DOM/Router.ts#L95)
 
 ___
 
@@ -203,7 +204,7 @@ Home page (default is `"home"`).
 
 #### Defined in
 
-[DOM/Router.ts:100](https://github.com/Frank-Mayer/photon/blob/779af4b/DOM/Router.ts#L100)
+[DOM/Router.ts:100](https://github.com/Frank-Mayer/photon/blob/4e33013/DOM/Router.ts#L100)
 
 ___
 
@@ -215,7 +216,7 @@ Current applied language
 
 #### Defined in
 
-[DOM/MultiLanguageRouter.ts:230](https://github.com/Frank-Mayer/photon/blob/779af4b/DOM/MultiLanguageRouter.ts#L230)
+[DOM/MultiLanguageRouter.ts:230](https://github.com/Frank-Mayer/photon/blob/4e33013/DOM/MultiLanguageRouter.ts#L230)
 
 ___
 
@@ -227,7 +228,7 @@ ___
 
 #### Defined in
 
-[DOM/MultiLanguageRouter.ts:232](https://github.com/Frank-Mayer/photon/blob/779af4b/DOM/MultiLanguageRouter.ts#L232)
+[DOM/MultiLanguageRouter.ts:232](https://github.com/Frank-Mayer/photon/blob/4e33013/DOM/MultiLanguageRouter.ts#L232)
 
 ___
 
@@ -243,7 +244,7 @@ Currently loaded path on the Frame.
 
 #### Defined in
 
-[DOM/Router.ts:85](https://github.com/Frank-Mayer/photon/blob/779af4b/DOM/Router.ts#L85)
+[DOM/Router.ts:85](https://github.com/Frank-Mayer/photon/blob/4e33013/DOM/Router.ts#L85)
 
 ___
 
@@ -273,7 +274,7 @@ If the title of the tab should be updated with the subpage, put a function in he
 
 #### Defined in
 
-[DOM/Router.ts:110](https://github.com/Frank-Mayer/photon/blob/779af4b/DOM/Router.ts#L110)
+[DOM/Router.ts:110](https://github.com/Frank-Mayer/photon/blob/4e33013/DOM/Router.ts#L110)
 
 ___
 
@@ -289,7 +290,23 @@ the HTMLElement to push the current page title as class (default is document.bod
 
 #### Defined in
 
-[DOM/Router.ts:115](https://github.com/Frank-Mayer/photon/blob/779af4b/DOM/Router.ts#L115)
+[DOM/Router.ts:115](https://github.com/Frank-Mayer/photon/blob/4e33013/DOM/Router.ts#L115)
+
+___
+
+### sitemap
+
+• `Protected` **sitemap**: `Set`<`string`\>
+
+Set of all available subpages
+
+#### Inherited from
+
+[Router](Router).[sitemap](Router#sitemap)
+
+#### Defined in
+
+[DOM/Router.ts:90](https://github.com/Frank-Mayer/photon/blob/4e33013/DOM/Router.ts#L90)
 
 ## Accessors
 
@@ -303,7 +320,7 @@ the HTMLElement to push the current page title as class (default is document.bod
 
 #### Defined in
 
-[DOM/Router.ts:73](https://github.com/Frank-Mayer/photon/blob/779af4b/DOM/Router.ts#L73)
+[DOM/Router.ts:73](https://github.com/Frank-Mayer/photon/blob/4e33013/DOM/Router.ts#L73)
 
 ___
 
@@ -319,7 +336,7 @@ Get the current location path as string Array.
 
 #### Defined in
 
-[DOM/Router.ts:168](https://github.com/Frank-Mayer/photon/blob/779af4b/DOM/Router.ts#L168)
+[DOM/Router.ts:168](https://github.com/Frank-Mayer/photon/blob/4e33013/DOM/Router.ts#L168)
 
 ## Methods
 
@@ -353,7 +370,7 @@ The addEventListener() method sets up a function that will be called whenever th
 
 #### Defined in
 
-[DOM/Router.ts:398](https://github.com/Frank-Mayer/photon/blob/779af4b/DOM/Router.ts#L398)
+[DOM/Router.ts:398](https://github.com/Frank-Mayer/photon/blob/4e33013/DOM/Router.ts#L398)
 
 ___
 
@@ -373,7 +390,7 @@ Gets the name of the page that should be displayed now
 
 #### Defined in
 
-[DOM/MultiLanguageRouter.ts:294](https://github.com/Frank-Mayer/photon/blob/779af4b/DOM/MultiLanguageRouter.ts#L294)
+[DOM/MultiLanguageRouter.ts:306](https://github.com/Frank-Mayer/photon/blob/4e33013/DOM/MultiLanguageRouter.ts#L306)
 
 ___
 
@@ -389,7 +406,7 @@ Find language to use
 
 #### Defined in
 
-[DOM/MultiLanguageRouter.ts:263](https://github.com/Frank-Mayer/photon/blob/779af4b/DOM/MultiLanguageRouter.ts#L263)
+[DOM/MultiLanguageRouter.ts:275](https://github.com/Frank-Mayer/photon/blob/4e33013/DOM/MultiLanguageRouter.ts#L275)
 
 ___
 
@@ -409,7 +426,7 @@ the current subPage name
 
 #### Defined in
 
-[DOM/Router.ts:268](https://github.com/Frank-Mayer/photon/blob/779af4b/DOM/Router.ts#L268)
+[DOM/Router.ts:268](https://github.com/Frank-Mayer/photon/blob/4e33013/DOM/Router.ts#L268)
 
 ___
 
@@ -435,7 +452,7 @@ Links every anchor tags to the Router.
 
 #### Defined in
 
-[DOM/Router.ts:204](https://github.com/Frank-Mayer/photon/blob/779af4b/DOM/Router.ts#L204)
+[DOM/Router.ts:204](https://github.com/Frank-Mayer/photon/blob/4e33013/DOM/Router.ts#L204)
 
 ___
 
@@ -459,7 +476,7 @@ ___
 
 #### Defined in
 
-[DOM/Router.ts:363](https://github.com/Frank-Mayer/photon/blob/779af4b/DOM/Router.ts#L363)
+[DOM/Router.ts:363](https://github.com/Frank-Mayer/photon/blob/4e33013/DOM/Router.ts#L363)
 
 ___
 
@@ -485,13 +502,13 @@ ___
 
 #### Defined in
 
-[DOM/MultiLanguageRouter.ts:308](https://github.com/Frank-Mayer/photon/blob/779af4b/DOM/MultiLanguageRouter.ts#L308)
+[DOM/MultiLanguageRouter.ts:320](https://github.com/Frank-Mayer/photon/blob/4e33013/DOM/MultiLanguageRouter.ts#L320)
 
 ___
 
 ### pageTitleToStoreLocation
 
-▸ `Protected` **pageTitleToStoreLocation**(`newPage`): `string`
+▸ `Protected` **pageTitleToStoreLocation**(`newPage`, `language?`): `string`
 
 Converts a given page page title into a path.
 
@@ -502,6 +519,7 @@ Default subpage location: /content/{language}/*.html
 | Name | Type |
 | :------ | :------ |
 | `newPage` | `string` |
+| `language?` | `string` |
 
 #### Returns
 
@@ -513,7 +531,7 @@ Default subpage location: /content/{language}/*.html
 
 #### Defined in
 
-[DOM/MultiLanguageRouter.ts:317](https://github.com/Frank-Mayer/photon/blob/779af4b/DOM/MultiLanguageRouter.ts#L317)
+[DOM/MultiLanguageRouter.ts:329](https://github.com/Frank-Mayer/photon/blob/4e33013/DOM/MultiLanguageRouter.ts#L329)
 
 ___
 
@@ -527,13 +545,13 @@ Preload all subpages in cache if Router.saveData returns `false`
 
 `void`
 
-#### Inherited from
+#### Overrides
 
 [Router](Router).[preloadSubpages](Router#preloadsubpages)
 
 #### Defined in
 
-[DOM/Router.ts:191](https://github.com/Frank-Mayer/photon/blob/779af4b/DOM/Router.ts#L191)
+[DOM/MultiLanguageRouter.ts:251](https://github.com/Frank-Mayer/photon/blob/4e33013/DOM/MultiLanguageRouter.ts#L251)
 
 ___
 
@@ -559,7 +577,7 @@ Push a new location to the url without reloading the page.
 
 #### Defined in
 
-[DOM/Router.ts:372](https://github.com/Frank-Mayer/photon/blob/779af4b/DOM/Router.ts#L372)
+[DOM/Router.ts:372](https://github.com/Frank-Mayer/photon/blob/4e33013/DOM/Router.ts#L372)
 
 ___
 
@@ -591,7 +609,7 @@ ___
 
 #### Defined in
 
-[DOM/Router.ts:419](https://github.com/Frank-Mayer/photon/blob/779af4b/DOM/Router.ts#L419)
+[DOM/Router.ts:419](https://github.com/Frank-Mayer/photon/blob/4e33013/DOM/Router.ts#L419)
 
 ___
 
@@ -617,7 +635,7 @@ Replace the location url without reloading the page.
 
 #### Defined in
 
-[DOM/Router.ts:387](https://github.com/Frank-Mayer/photon/blob/779af4b/DOM/Router.ts#L387)
+[DOM/Router.ts:387](https://github.com/Frank-Mayer/photon/blob/4e33013/DOM/Router.ts#L387)
 
 ___
 
@@ -640,7 +658,7 @@ Change language to display
 
 #### Defined in
 
-[DOM/MultiLanguageRouter.ts:252](https://github.com/Frank-Mayer/photon/blob/779af4b/DOM/MultiLanguageRouter.ts#L252)
+[DOM/MultiLanguageRouter.ts:264](https://github.com/Frank-Mayer/photon/blob/4e33013/DOM/MultiLanguageRouter.ts#L264)
 
 ___
 
@@ -668,7 +686,7 @@ Injects the content of a given sub-page into the sub-page Frame.
 
 #### Defined in
 
-[DOM/Router.ts:277](https://github.com/Frank-Mayer/photon/blob/779af4b/DOM/Router.ts#L277)
+[DOM/Router.ts:277](https://github.com/Frank-Mayer/photon/blob/4e33013/DOM/Router.ts#L277)
 
 ___
 
@@ -688,7 +706,7 @@ ___
 
 #### Defined in
 
-[DOM/MultiLanguageRouter.ts:302](https://github.com/Frank-Mayer/photon/blob/779af4b/DOM/MultiLanguageRouter.ts#L302)
+[DOM/MultiLanguageRouter.ts:314](https://github.com/Frank-Mayer/photon/blob/4e33013/DOM/MultiLanguageRouter.ts#L314)
 
 ___
 
@@ -708,4 +726,4 @@ Check wether or not to run the router in low data mode
 
 #### Defined in
 
-[DOM/Router.ts:175](https://github.com/Frank-Mayer/photon/blob/779af4b/DOM/Router.ts#L175)
+[DOM/Router.ts:175](https://github.com/Frank-Mayer/photon/blob/4e33013/DOM/Router.ts#L175)
